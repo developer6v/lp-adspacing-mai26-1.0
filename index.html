@@ -1,0 +1,2912 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <title>AdsPacing — A IA de tráfego que mora no seu WhatsApp · 50% OFF vitalício</title>
+  <meta name="description" content="Pergunte sobre suas contas Meta Ads e Google Ads dentro do WhatsApp. O Pacer.ai responde em segundos com diagnóstico e ação. 50% OFF vitalício pros 100 primeiros." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A IA de tráfego mora no seu WhatsApp." />
+  <meta property="og:description" content="50% OFF vitalício pros 100 primeiros gestores que entrarem na waitlist do AdsPacing." />
+  <meta property="og:image" content="og-cover.png" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="public/img/logos/logoquadrada.png" />
+  <link rel="shortcut icon" type="image/png" href="public/img/logos/logoquadrada.png" />
+  <link rel="apple-touch-icon" href="public/img/logos/logoquadrada.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       AdsPacing — landing waitlist
+       Direção: SaaS clean (referência Shopify), produto em destaque
+       ========================================================= */
+    :root {
+      --bg:           #FFFFFF;
+      --bg-soft:      #FAFAF7;
+      --bg-warm:      #F4F0E8;
+      --bg-dark:      #14293C;
+      --bg-deep:      #0B1A2A;
+      --card:         #FFFFFF;
+      --line:         #E8E6DF;
+      --line-strong:  #CFCBC0;
+
+      --ink:          #0A0A0A;
+      --ink-soft:     #3F3F46;
+      --ink-mute:     #6B6B72;
+      --ink-faint:    #9C9CA1;
+      --paper:        #FBFAF7;
+
+      --primary:      #C46934;
+      --primary-deep: #A55323;
+      --primary-tint: #FBF1E9;
+      --primary-soft: #F0DBC4;
+      --primary-glow: rgba(196, 105, 52, .28);
+
+      --navy:         #14293C;
+      --navy-deep:    #0B1A2A;
+      --navy-soft:    #1F3D55;
+      --navy-tint:    #E6EAEF;
+      --mid-blue:     #2575A0;
+
+      --wa:           #128C56;
+      --wa-deep:      #0C6A40;
+      --wa-tint:      #E6F4EE;
+      --wa-bright:    #25D366;
+      --wa-bg:        #0B141A;
+      --wa-in:        #1F2C33;
+      --wa-out:       #005C4B;
+      --wa-tick:      #53BDEB;
+      --wa-header:    #1F2C33;
+
+      --signal:       #E0392E;
+      --signal-tint:  #FEF2F2;
+
+      --accent:       #FFD964;
+      --accent-soft:  #FFF6D8;
+
+      --display:      'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --sans:         'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --mono:         'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+      --radius-sm: 8px;
+      --radius:    14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+
+      --shadow-sm:   0 1px 2px rgba(10,10,15,.04), 0 2px 6px -2px rgba(10,10,15,.06);
+      --shadow:      0 4px 8px -2px rgba(10,10,15,.06), 0 12px 32px -10px rgba(10,10,15,.10);
+      --shadow-lg:   0 20px 40px -12px rgba(10,10,15,.12), 0 50px 100px -30px rgba(10,10,15,.18);
+      --shadow-prod: 0 30px 60px -20px rgba(10,10,15,.18), 0 60px 120px -40px rgba(91, 71, 224, .25);
+
+      --container: 1200px;
+      --container-wide: 1320px;
+      --gutter: clamp(20px, 4vw, 32px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 16px;
+      font-weight: 400;
+      font-feature-settings: "ss01","ss03","cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+    img, svg { display: block; max-width: 100%; }
+    button { font: inherit; cursor: pointer; border: 0; background: transparent; color: inherit; }
+    a { color: inherit; text-decoration: none; }
+    input { font: inherit; color: inherit; }
+    ::selection { background: var(--primary); color: #fff; }
+
+    .wrap { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+    .wrap-wide { max-width: var(--container-wide); margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* ===== TOPBAR ===== */
+    .topbar {
+      background: var(--bg-dark);
+      color: #fff;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .02em;
+      position: relative;
+      overflow: hidden;
+    }
+    .topbar::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(60% 100% at 50% 50%, rgba(196,105,52,.12), transparent 70%);
+      pointer-events: none;
+    }
+    .topbar .wrap-wide {
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      gap: 16px;
+      padding: 10px var(--gutter);
+      flex-wrap: wrap;
+    }
+    .topbar .pulse {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--primary); position: relative; flex: 0 0 auto;
+    }
+    .topbar .pulse::after {
+      content:""; position:absolute; inset:-3px; border-radius:50%;
+      background: var(--primary); opacity:.5;
+      animation: pulse 2.4s ease-out infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(.6); opacity: .55; }
+      80%, 100% { transform: scale(2.2); opacity: 0; }
+    }
+    .topbar-msg b { color: var(--primary); font-weight: 700; }
+    .topbar-msg .vagas-num { color: #fff; font-weight: 700; }
+
+    .topbar-progress {
+      width: 180px;
+      height: 6px;
+      background: rgba(255,255,255,.10);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(255,255,255,.06);
+      flex: 0 0 auto;
+    }
+    .topbar-progress-fill {
+      position: relative;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary) 0%, #DA8550 100%);
+      border-radius: 999px;
+      box-shadow: 0 0 12px rgba(196,105,52,.7);
+      transition: width 1.6s cubic-bezier(.2,.8,.2,1);
+    }
+    .topbar-progress-fill::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.45) 50%, transparent 70%);
+      transform: translateX(-100%);
+      animation: shimmer 2.4s ease-in-out infinite;
+      animation-delay: 1.6s;
+    }
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      60%, 100% { transform: translateX(100%); }
+    }
+    .topbar-pct {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: .04em;
+      flex: 0 0 auto;
+    }
+    .topbar a.topbar-link {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(255,255,255,.35);
+      transition: text-decoration-color .2s ease, color .2s ease;
+      flex: 0 0 auto;
+      font-weight: 600;
+    }
+    .topbar a.topbar-link:hover { text-decoration-color: var(--primary); color: var(--primary); }
+
+    @media (max-width: 720px) {
+      .topbar-progress, .topbar-pct { display: none; }
+      .topbar .wrap-wide { gap: 10px; padding: 9px var(--gutter); font-size: 11.5px; }
+    }
+
+    /* ===== HEADER ===== */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,.86);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .wrap-wide {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 24px;
+      padding: 14px var(--gutter);
+    }
+    .brand {
+      display: inline-flex; align-items: center;
+      color: var(--navy);
+      flex: 0 0 auto;
+    }
+    .brand-img {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+    .brand-square {
+      height: 32px;
+      width: 32px;
+      display: block;
+    }
+
+    .nav-main {
+      display: flex; gap: 28px; align-items: center;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+    .nav-main a { transition: color .15s ease; }
+    .nav-main a:hover { color: var(--ink); }
+    .nav-main .nav-link {
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .nav-cta-row { display: flex; align-items: center; gap: 14px; }
+    .nav-secondary {
+      font-size: 14.5px; color: var(--ink-soft); font-weight: 500;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .nav-secondary:hover { color: var(--ink); }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -.005em;
+      transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+      box-shadow: 0 6px 16px -6px var(--primary-glow);
+    }
+    .nav-cta:hover { background: var(--primary-deep); transform: translateY(-1px); box-shadow: 0 10px 24px -6px var(--primary-glow); }
+
+    @media (max-width: 880px) {
+      .nav-main { display: none; }
+      .nav-secondary { display: none; }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      padding: clamp(56px, 8vw, 110px) 0 clamp(40px, 6vw, 80px);
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: ""; position: absolute;
+      left: 50%; top: -120px; transform: translateX(-50%);
+      width: 1200px; height: 600px;
+      background:
+        radial-gradient(60% 60% at 50% 50%, rgba(196, 105, 52, .14), transparent 70%),
+        radial-gradient(50% 50% at 80% 50%, rgba(37, 117, 160, .10), transparent 70%);
+      filter: blur(20px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero .wrap { position: relative; z-index: 1; }
+
+    .eyebrow-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      margin-bottom: 28px;
+    }
+    .eyebrow-pill .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--wa); position: relative;
+    }
+    .eyebrow-pill .dot::after {
+      content:""; position:absolute; inset:-3px; border-radius:50%;
+      background: var(--wa); opacity: .25;
+      animation: pulse 2.4s ease-out infinite;
+    }
+    .eyebrow-pill b { color: var(--ink); font-weight: 600; }
+    .eyebrow-pill .arrow { color: var(--primary); }
+
+    h1.hero-h1 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(40px, 6.5vw, 88px);
+      line-height: 1;
+      letter-spacing: -.04em;
+      color: var(--ink);
+      max-width: 18ch;
+      margin: 0 auto;
+    }
+    h1.hero-h1 .grad {
+      background: linear-gradient(96deg, var(--primary) 0%, #DA8550 50%, var(--mid-blue) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+
+    .hero-sub {
+      max-width: 56ch;
+      margin: 24px auto 0;
+      font-size: clamp(17px, 1.5vw, 19px);
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+    .hero-sub b { color: var(--ink); font-weight: 600; }
+
+    .hero-form {
+      max-width: 460px;
+      margin: 36px auto 0;
+    }
+    .form-card {
+      display: grid;
+      gap: 10px;
+      padding: 18px;
+      background: #fff;
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      text-align: left;
+    }
+    .form-card .field {
+      display: flex; align-items: center; gap: 10px;
+      padding: 13px 16px;
+      background: #FAFAF7;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .form-card .field:focus-within {
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px var(--primary-glow);
+    }
+    .form-card .field svg { color: var(--ink-mute); flex: 0 0 auto; }
+    .form-card .field:focus-within svg { color: var(--primary); }
+    .form-card .field input {
+      flex: 1; min-width: 0;
+      background: transparent; border: 0; outline: none;
+      color: var(--ink);
+      font-size: 16px;
+      font-family: var(--sans);
+      letter-spacing: -.005em;
+    }
+    .form-card .field input::placeholder { color: var(--ink-faint); }
+    .form-card .cta-inline {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 16px 22px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -.005em;
+      transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+      width: 100%;
+      box-shadow: 0 8px 20px -8px var(--primary-glow);
+      position: relative;
+      overflow: hidden;
+    }
+    .form-card .cta-inline::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%);
+      transform: translateX(-110%);
+      transition: transform .9s ease;
+    }
+    .form-card .cta-inline:hover::before { transform: translateX(110%); }
+    .form-card .cta-inline:hover { background: var(--primary-deep); transform: translateY(-1px); box-shadow: 0 12px 28px -8px var(--primary-glow); }
+    .form-card .cta-inline:active { transform: translateY(0); }
+    .form-card .cta-inline[disabled] { opacity: .65; cursor: progress; }
+
+    .field.invalid {
+      border-color: var(--signal);
+      background: var(--signal-tint);
+    }
+    .field.invalid svg { color: var(--signal); }
+    .field-error {
+      display: none;
+      margin-top: -4px;
+      font-size: 12.5px; color: var(--signal);
+      font-family: var(--mono);
+      letter-spacing: -.005em;
+      padding: 0 6px;
+    }
+    .field.invalid + .field-error { display: block; }
+
+    .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+
+    .form-meta {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 6px 18px;
+      margin-top: 14px;
+      font-size: 13px; color: var(--ink-mute);
+    }
+    .form-meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .form-meta svg { color: var(--wa); flex: 0 0 auto; }
+
+    .hero-extras {
+      margin-top: 24px;
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      font-size: 14px; color: var(--ink-soft);
+      flex-wrap: wrap;
+    }
+    .hero-extras a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--ink-faint);
+      transition: text-decoration-color .15s ease, color .15s ease;
+      font-weight: 500;
+    }
+    .hero-extras a:hover { color: var(--primary); text-decoration-color: var(--primary); }
+    .hero-extras .sep { color: var(--ink-faint); }
+
+    /* ===== HERO PRODUCT ===== */
+    .hero-product {
+      position: relative;
+      max-width: 1180px;
+      margin: clamp(40px, 5vw, 72px) auto 0;
+      padding: 0 var(--gutter);
+    }
+    .browser-frame {
+      position: relative;
+      background: linear-gradient(180deg, #1A1A22 0%, #0E0E14 100%);
+      border-radius: 18px;
+      padding: 14px 14px 0;
+      box-shadow: var(--shadow-prod);
+      overflow: hidden;
+    }
+    .browser-bar {
+      display: flex; align-items: center; gap: 8px;
+      padding: 4px 6px 14px;
+    }
+    .browser-bar .dots { display: inline-flex; gap: 6px; }
+    .browser-bar .dots span {
+      width: 11px; height: 11px; border-radius: 50%;
+      background: rgba(255,255,255,.18);
+    }
+    .browser-bar .dots span:nth-child(1) { background: #FF5F57; }
+    .browser-bar .dots span:nth-child(2) { background: #FEBC2E; }
+    .browser-bar .dots span:nth-child(3) { background: #28C840; }
+    .browser-bar .url {
+      flex: 1;
+      max-width: 380px;
+      margin: 0 auto;
+      padding: 6px 14px;
+      background: rgba(255,255,255,.06);
+      border-radius: 8px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: rgba(255,255,255,.65);
+      text-align: center;
+      letter-spacing: .02em;
+    }
+    .browser-bar .url b { color: rgba(255,255,255,.95); font-weight: 500; }
+    .browser-screen {
+      position: relative;
+      border-radius: 8px 8px 0 0;
+      overflow: hidden;
+      background: #0F0F1A;
+      aspect-ratio: 16 / 10.5;
+    }
+    .browser-screen img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center;
+      display: block;
+    }
+
+    .floating-chat {
+      position: absolute;
+      right: clamp(-10px, 2vw, 30px);
+      bottom: clamp(-30px, -2vw, -50px);
+      width: clamp(220px, 28vw, 320px);
+      background: var(--wa-bg);
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: 0 30px 60px -20px rgba(0,0,0,.5), 0 0 0 6px #fff, 0 40px 80px -20px var(--primary-glow);
+      transform: rotate(2deg);
+      z-index: 2;
+      animation: floaty 6s ease-in-out infinite;
+    }
+    @keyframes floaty {
+      0%, 100% { transform: rotate(2deg) translateY(0); }
+      50% { transform: rotate(2deg) translateY(-8px); }
+    }
+    .floating-chat .fc-head {
+      display: flex; align-items: center; gap: 10px;
+      padding: 4px 6px 10px;
+      border-bottom: 1px solid rgba(255,255,255,.05);
+    }
+    .floating-chat .fc-avatar {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #DA8550);
+      color: #fff;
+      display: grid; place-items: center;
+      font-weight: 700; font-size: 12px;
+      letter-spacing: -.02em;
+    }
+    .floating-chat .fc-name { color: #E9EDEF; font-size: 13px; font-weight: 500; }
+    .floating-chat .fc-status { color: rgba(233,237,239,.6); font-size: 11px; font-family: var(--mono); }
+    .floating-chat .fc-msgs { display: flex; flex-direction: column; gap: 5px; padding: 10px 4px; }
+    .floating-chat .bub {
+      max-width: 88%;
+      padding: 7px 10px 5px;
+      border-radius: 8px;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #E9EDEF;
+      box-shadow: 0 1px 1px rgba(0,0,0,.18);
+    }
+    .floating-chat .bub.in { background: var(--wa-in); border-top-left-radius: 2px; align-self: flex-start; }
+    .floating-chat .bub.out { background: var(--wa-out); border-top-right-radius: 2px; align-self: flex-end; }
+    .floating-chat .bub b { color: #fff; font-weight: 600; }
+    .floating-chat .bub .pos { color: #86EFAC; font-family: var(--mono); }
+    .floating-chat .bub .neg { color: #FCA5A5; font-family: var(--mono); }
+    .floating-chat .bub .num { color: #fff; font-family: var(--mono); font-weight: 500; }
+
+    @media (max-width: 720px) {
+      .floating-chat {
+        position: relative;
+        right: auto; bottom: auto;
+        margin: 18px auto 0;
+        transform: none;
+        animation: none;
+      }
+    }
+
+    /* ===== INTEGRATIONS BAR ===== */
+    .integrations {
+      padding: clamp(80px, 10vw, 130px) 0 clamp(40px, 5vw, 60px);
+      text-align: center;
+    }
+    .integrations h2 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(15px, 1.5vw, 17px);
+      color: var(--ink-mute);
+      letter-spacing: -.005em;
+      margin: 0 0 32px;
+    }
+    .integrations h2 b { color: var(--ink); font-weight: 700; }
+    .int-row {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      align-items: center;
+      gap: clamp(28px, 5vw, 64px);
+      opacity: .9;
+    }
+    .int-logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: -.015em;
+      transition: opacity .2s ease;
+      filter: grayscale(.1);
+    }
+    .int-logo:hover { opacity: 1; }
+    .int-logo svg { flex: 0 0 auto; }
+
+    /* ===== STATS BAND ===== */
+    .stats-band {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: clamp(40px, 5vw, 56px) 0;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(20px, 3vw, 32px);
+      text-align: center;
+    }
+    .stats-grid .stat-num {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(34px, 4.4vw, 56px);
+      letter-spacing: -.035em;
+      color: var(--ink);
+      line-height: 1;
+      font-feature-settings: "tnum","ss01";
+    }
+    .stats-grid .stat-num .accent { color: var(--primary); }
+    .stats-grid .stat-label {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--ink-mute);
+      letter-spacing: -.005em;
+    }
+    @media (max-width: 720px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    }
+
+    /* ===== SECTION HEAD ===== */
+    section.editorial { padding: clamp(72px, 9vw, 130px) 0; }
+    .section-head {
+      max-width: 760px;
+      margin: 0 auto clamp(40px, 5vw, 72px);
+      text-align: center;
+    }
+    .section-head.left { text-align: left; margin-left: 0; margin-right: 0; }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .eyebrow.dark { color: #F0AC73; }
+    .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+    h2.section-title {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(34px, 4.6vw, 60px);
+      letter-spacing: -.035em;
+      line-height: 1.04;
+      color: var(--ink);
+      margin: 0;
+      max-width: 22ch;
+    }
+    .section-head.center h2.section-title { margin-left: auto; margin-right: auto; }
+
+    h2 .accent { color: var(--primary); }
+    h2 .grad {
+      background: linear-gradient(96deg, var(--primary) 0%, #DA8550 50%, var(--mid-blue) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+
+    .lead {
+      font-size: clamp(16px, 1.4vw, 18px);
+      color: var(--ink-soft);
+      line-height: 1.55;
+      max-width: 60ch;
+      margin: 18px auto 0;
+    }
+    .section-head.left .lead { margin-left: 0; }
+    .lead b { color: var(--ink); font-weight: 600; }
+
+    /* ===== ZIGZAG FEATURE ===== */
+    .zig {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(40px, 6vw, 88px);
+      align-items: center;
+      margin-bottom: clamp(72px, 8vw, 120px);
+    }
+    .zig:last-child { margin-bottom: 0; }
+    .zig.reverse { grid-template-columns: 1.1fr 1fr; }
+    .zig.reverse .zig-text { order: 2; }
+    .zig.reverse .zig-art { order: 1; }
+    @media (max-width: 880px) {
+      .zig, .zig.reverse { grid-template-columns: 1fr; gap: 36px; }
+      .zig.reverse .zig-text { order: 1; }
+      .zig.reverse .zig-art { order: 2; }
+    }
+
+    .zig-eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .zig-eyebrow .num {
+      display: inline-grid; place-items: center;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--primary-tint);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .zig-text h3 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(28px, 3.4vw, 44px);
+      letter-spacing: -.03em;
+      line-height: 1.05;
+      color: var(--ink);
+      margin: 0 0 18px;
+      max-width: 18ch;
+    }
+    .zig-text h3 .accent { color: var(--primary); }
+    .zig-text p {
+      font-size: 16.5px;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      max-width: 50ch;
+      margin: 0 0 22px;
+    }
+    .zig-text p b { color: var(--ink); font-weight: 600; }
+
+    .zig-bullets {
+      list-style: none;
+      padding: 0; margin: 0 0 28px;
+      display: grid; gap: 12px;
+    }
+    .zig-bullets li {
+      display: grid;
+      grid-template-columns: 22px 1fr;
+      gap: 12px;
+      align-items: start;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+    }
+    .zig-bullets li b { color: var(--ink); font-weight: 600; }
+    .zig-bullets li svg {
+      width: 22px; height: 22px;
+      padding: 4px;
+      background: var(--primary-tint);
+      color: var(--primary);
+      border-radius: 999px;
+      flex: 0 0 auto;
+    }
+
+    .zig-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--primary);
+      transition: gap .2s ease, color .2s ease;
+    }
+    .zig-link:hover { gap: 12px; color: var(--primary-deep); }
+
+    /* zigzag art frames */
+    .zig-art {
+      position: relative;
+    }
+    .product-frame {
+      position: relative;
+      background: linear-gradient(180deg, #1A1A22 0%, #0E0E14 100%);
+      border-radius: 18px;
+      padding: 12px 12px 0;
+      box-shadow: var(--shadow-prod);
+      overflow: hidden;
+    }
+    .product-frame .browser-bar { padding: 2px 4px 10px; }
+    .product-frame .browser-bar .url { max-width: 300px; font-size: 11px; padding: 5px 10px; }
+    .product-frame .product-screen {
+      border-radius: 6px 6px 0 0;
+      overflow: hidden;
+      background: #0F0F1A;
+      aspect-ratio: 16 / 11;
+    }
+    .product-frame .product-screen img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center;
+      display: block;
+    }
+
+    /* zig accent floats */
+    .zig-art .badge-float {
+      position: absolute;
+      padding: 12px 16px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      font-family: var(--display);
+      font-size: 14px;
+      color: var(--ink);
+      display: flex; align-items: center; gap: 10px;
+      z-index: 2;
+      animation: floaty 5s ease-in-out infinite;
+    }
+    .zig-art .badge-float .ico {
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      background: var(--primary-tint);
+      color: var(--primary);
+      display: grid; place-items: center;
+      flex: 0 0 auto;
+    }
+    .zig-art .badge-float .ico.green {
+      background: var(--wa-tint); color: var(--wa);
+    }
+    .zig-art .badge-float .ico.signal {
+      background: var(--signal-tint); color: var(--signal);
+    }
+    .zig-art .badge-float b { color: var(--ink); font-weight: 700; display: block; }
+    .zig-art .badge-float span { display: block; color: var(--ink-mute); font-size: 12px; font-weight: 400; }
+    .zig-art .badge-tl { top: -16px; left: -16px; }
+    .zig-art .badge-tr { top: -16px; right: -16px; }
+    .zig-art .badge-bl { bottom: -22px; left: -16px; }
+    .zig-art .badge-br { bottom: -22px; right: -16px; }
+    @media (max-width: 880px) {
+      .zig-art .badge-float { display: none; }
+    }
+
+    /* ===== PACER ZAP SECTION ===== */
+    .pacer-zap {
+      background: var(--bg-dark);
+      color: #fff;
+      padding: clamp(72px, 9vw, 130px) 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .pacer-zap::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(60% 50% at 20% 20%, rgba(196, 105, 52, .22), transparent 60%),
+        radial-gradient(50% 50% at 80% 90%, rgba(37, 117, 160, .18), transparent 60%);
+      pointer-events: none;
+    }
+    .pacer-zap .wrap { position: relative; }
+    .pacer-zap h2.section-title { color: #fff; }
+    .pacer-zap .lead { color: rgba(255,255,255,.7); }
+    .pacer-zap .lead b { color: #fff; }
+
+    .pz-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px, 6vw, 80px);
+      align-items: center;
+    }
+    @media (max-width: 880px) { .pz-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+    .pz-text h3 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(28px, 3.6vw, 44px);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      color: #fff;
+      margin: 0 0 18px;
+    }
+    .pz-text h3 .accent { color: var(--primary); }
+    .pz-text p { color: rgba(255,255,255,.7); font-size: 16.5px; line-height: 1.6; max-width: 50ch; margin: 0 0 22px; }
+    .pz-text p b { color: #fff; font-weight: 600; }
+
+    /* override dos bullets dentro do fundo escuro Pacer.ai */
+    .pz-text .zig-bullets li {
+      color: rgba(255,255,255,.85);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .pz-text .zig-bullets li b {
+      color: #fff;
+      font-weight: 700;
+    }
+    .pz-text .zig-bullets li svg {
+      background: rgba(196, 105, 52, .18);
+      color: #F0AC73;
+      border: 1px solid rgba(240, 172, 115, .35);
+    }
+
+    .pz-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-light {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px;
+      background: #fff;
+      color: var(--ink);
+      border-radius: 999px;
+      font-weight: 600; font-size: 15px;
+      transition: transform .15s ease, background .2s ease, color .2s ease;
+    }
+    .btn-light:hover { transform: translateY(-1px); background: var(--primary); color: #fff; }
+    .btn-ghost-dark {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px;
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px;
+      font-weight: 500; font-size: 15px;
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .btn-ghost-dark:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.5); }
+
+    /* WhatsApp simulation card */
+    .wa-card {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      background: var(--wa-bg);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 60px 120px -40px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.06), 0 0 60px -10px var(--primary-glow);
+    }
+    .wa-header {
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 16px;
+      background: var(--wa-header);
+      border-bottom: 1px solid rgba(255,255,255,.05);
+    }
+    .wa-back { color: rgba(255,255,255,.6); display: flex; }
+    .wa-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #DA8550);
+      color: #fff;
+      display: grid; place-items: center;
+      font-weight: 700; font-size: 15px;
+      letter-spacing: -.02em;
+      position: relative;
+    }
+    .wa-avatar::after {
+      content:""; position:absolute; right:-2px; bottom:-2px;
+      width: 11px; height: 11px; border-radius: 50%;
+      background: var(--wa-bright); border: 2px solid var(--wa-header);
+    }
+    .wa-meta { line-height: 1.15; flex: 1; }
+    .wa-name { font-weight: 500; color: #E9EDEF; font-size: 15px; }
+    .wa-status { font-size: 12px; color: rgba(233,237,239,.6); font-family: var(--mono); letter-spacing: .02em; }
+    .wa-actions { display: flex; gap: 14px; color: rgba(255,255,255,.55); }
+
+    .wa-thread {
+      position: relative;
+      min-height: 480px;
+      padding: 18px 14px 22px;
+      background:
+        radial-gradient(120% 80% at 50% 0%, rgba(255,255,255,.02), transparent 60%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><g fill='none' stroke='%23ffffff' stroke-width='1' stroke-linecap='round' opacity='.025'><path d='M14 30 q10 -16 26 0'/><path d='M62 60 q14 -10 26 8'/><circle cx='160' cy='44' r='10'/><path d='M30 110 l16 16 l30 -30'/><path d='M124 132 q10 16 30 4'/><path d='M170 188 l-22 -22'/><circle cx='66' cy='180' r='6'/><path d='M188 92 q-12 8 -2 22'/></g></svg>"),
+        var(--wa-bg);
+      background-size: auto, 220px 220px, cover;
+    }
+    .wa-thread::before {
+      content: "Hoje · 14:32"; position: sticky; top: 6px;
+      display: block; width: fit-content; margin: 0 auto 12px;
+      padding: 4px 12px;
+      font-size: 11px; color: rgba(233,237,239,.65);
+      background: rgba(31, 44, 51, .92);
+      border-radius: 6px;
+      font-family: var(--mono);
+      letter-spacing: .02em;
+    }
+
+    .msg {
+      max-width: 85%;
+      margin-bottom: 6px;
+      padding: 8px 10px 6px;
+      font-size: 13.5px; line-height: 1.42;
+      color: #E9EDEF;
+      border-radius: 8px;
+      position: relative;
+      box-shadow: 0 1px 1px rgba(0,0,0,.18);
+      opacity: 0;
+      transform: translateY(6px) scale(.98);
+      animation: msg-in .42s cubic-bezier(.2,.8,.2,1) forwards;
+    }
+    @keyframes msg-in { to { opacity: 1; transform: none; } }
+    .msg.in { background: var(--wa-in); border-top-left-radius: 2px; align-self: flex-start; }
+    .msg.in::before {
+      content:""; position:absolute; top:0; left:-7px;
+      width:0; height:0; border: 7px solid transparent;
+      border-top-color: var(--wa-in);
+      border-right-color: var(--wa-in);
+    }
+    .msg.out {
+      background: var(--wa-out); margin-left: auto;
+      border-top-right-radius: 2px;
+    }
+    .msg.out::before {
+      content:""; position:absolute; top:0; right:-7px;
+      width:0; height:0; border: 7px solid transparent;
+      border-top-color: var(--wa-out);
+      border-left-color: var(--wa-out);
+    }
+    .msg .text { white-space: pre-wrap; }
+    .msg .text b { color: #fff; font-weight: 600; }
+    .msg .num { font-family: var(--mono); font-weight: 500; }
+    .msg .neg { font-family: var(--mono); color: #FCA5A5; font-weight: 500; }
+    .msg .pos { font-family: var(--mono); color: #86EFAC; font-weight: 500; }
+    .msg .meta {
+      display: inline-flex; align-items: center; gap: 4px;
+      float: right; margin: 4px 0 0 8px;
+      font-size: 10.5px; color: rgba(233,237,239,.55);
+      font-family: var(--mono);
+    }
+    .msg.out .meta { color: rgba(255,255,255,.65); }
+    .msg .ticks { color: var(--wa-tick); display: inline-flex; }
+    .msg.delay-1 { animation-delay: .25s; }
+    .msg.delay-2 { animation-delay: 1.2s; }
+    .msg.delay-3 { animation-delay: 2.6s; }
+    .msg.delay-4 { animation-delay: 4.6s; }
+
+    .typing {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 11px 14px;
+      background: var(--wa-in);
+      border-radius: 8px;
+      border-top-left-radius: 2px;
+      margin-top: 6px;
+      opacity: 0;
+      animation: msg-in .42s cubic-bezier(.2,.8,.2,1) forwards;
+      animation-delay: 6.2s;
+    }
+    .typing span {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: rgba(233,237,239,.55);
+      animation: typing-bounce 1.2s ease-in-out infinite;
+    }
+    .typing span:nth-child(2) { animation-delay: .15s; }
+    .typing span:nth-child(3) { animation-delay: .3s; }
+    @keyframes typing-bounce {
+      0%, 60%, 100% { transform: translateY(0); opacity: .5; }
+      30% { transform: translateY(-4px); opacity: 1; }
+    }
+
+    .wa-input-row {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 14px;
+      background: var(--wa-header);
+      color: rgba(255,255,255,.5);
+    }
+    .wa-input-fake {
+      flex: 1; padding: 9px 12px;
+      background: #2A3942; border-radius: 999px;
+      color: rgba(255,255,255,.55); font-size: 12.5px;
+    }
+    .wa-input-row .send {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: #00A884; display: grid; place-items: center;
+      color: #fff;
+    }
+
+    /* ===== USE CASES (Para todos) ===== */
+    .usecases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(20px, 2.5vw, 28px);
+    }
+    @media (max-width: 880px) { .usecases-grid { grid-template-columns: 1fr; } }
+
+    .usecase {
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex; flex-direction: column; gap: 16px;
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .usecase:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--line-strong);
+    }
+    .usecase .uc-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--ink);
+      color: #fff;
+      display: grid; place-items: center;
+    }
+    .usecase.purple .uc-icon { background: var(--primary); }
+    .usecase.green .uc-icon { background: var(--wa); }
+    .usecase h4 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -.02em;
+      margin: 0;
+      color: var(--ink);
+    }
+    .usecase p {
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+      margin: 0;
+    }
+    .usecase .uc-quote {
+      margin-top: auto;
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+      position: relative;
+    }
+    .usecase .uc-quote::before {
+      content: "“";
+      position: absolute;
+      top: 6px; left: 12px;
+      font-family: var(--display);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary);
+      opacity: .3;
+    }
+    .usecase .uc-quote .author {
+      display: block; margin-top: 8px;
+      font-size: 12px;
+      color: var(--ink-mute);
+      font-family: var(--mono);
+      letter-spacing: -.005em;
+    }
+    .usecase .uc-quote .author b { color: var(--ink); font-weight: 600; }
+
+    /* ===== VIDEO (phone mockup vertical) ===== */
+    .video-section-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px, 6vw, 80px);
+      align-items: center;
+    }
+    @media (max-width: 880px) {
+      .video-section-grid { grid-template-columns: 1fr; gap: 48px; }
+      .video-section-grid .video-text { text-align: center; }
+      .video-section-grid .video-text .lead,
+      .video-section-grid .video-text .zig-bullets { margin-left: auto; margin-right: auto; }
+      .video-section-grid .video-text h2.section-title { margin-left: auto; margin-right: auto; }
+    }
+    .video-text h2.section-title { max-width: 18ch; margin-bottom: 18px; }
+    .video-text .lead { margin: 0 0 24px; max-width: 50ch; }
+    .video-text .zig-bullets { margin-bottom: 28px; max-width: 44ch; }
+
+    /* phone frame */
+    .phone-stage {
+      position: relative;
+      display: grid; place-items: center;
+      padding: 20px 0;
+    }
+    .phone-stage::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(50% 50% at 50% 50%, rgba(196,105,52,.18), transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+      filter: blur(20px);
+    }
+
+    .phone-frame {
+      position: relative;
+      width: clamp(260px, 28vw, 340px);
+      aspect-ratio: 9 / 19.5;
+      background: #0A0A0A;
+      border-radius: 44px;
+      padding: 10px;
+      box-shadow:
+        0 0 0 2px #1F1F22,
+        0 0 0 4px #0A0A0A,
+        0 50px 100px -30px rgba(0,0,0,.55),
+        0 0 80px -20px var(--primary-glow);
+      z-index: 1;
+      transition: transform .8s cubic-bezier(.2,.7,.2,1);
+    }
+    .phone-frame:hover { transform: translateY(-4px) rotate(-1deg); }
+    .phone-frame::before {
+      content: ""; position: absolute;
+      left: -1px; top: 90px;
+      width: 3px; height: 60px;
+      background: #1F1F22;
+      border-radius: 0 2px 2px 0;
+    }
+    .phone-frame::after {
+      content: ""; position: absolute;
+      right: -1px; top: 130px;
+      width: 3px; height: 90px;
+      background: #1F1F22;
+      border-radius: 2px 0 0 2px;
+    }
+
+    .phone-screen {
+      position: relative;
+      width: 100%; height: 100%;
+      border-radius: 36px;
+      overflow: hidden;
+      background: #000;
+      cursor: pointer;
+    }
+    .phone-notch {
+      position: absolute;
+      top: 12px; left: 50%;
+      transform: translateX(-50%);
+      width: 96px; height: 26px;
+      background: #000;
+      border-radius: 16px;
+      z-index: 4;
+      box-shadow: 0 0 0 1px rgba(255,255,255,.04);
+    }
+    .phone-notch::after {
+      content: ""; position: absolute;
+      right: 14px; top: 50%;
+      transform: translateY(-50%);
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #1A1A22;
+      box-shadow: inset 0 0 0 2px rgba(255,255,255,.05);
+    }
+    .phone-video {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      background: #000;
+      z-index: 2;
+      display: block;
+    }
+    .phone-tag {
+      position: absolute;
+      top: 50px; left: 50%;
+      transform: translateX(-50%);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      background: rgba(0,0,0,.5);
+      color: rgba(255,255,255,.85);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      z-index: 5;
+      pointer-events: none;
+    }
+    .phone-sound {
+      position: absolute;
+      bottom: 18px; right: 18px;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      background: rgba(0,0,0,.55);
+      color: #fff;
+      display: grid; place-items: center;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.18);
+      z-index: 5;
+      transition: background .2s ease, transform .15s ease, border-color .2s ease;
+      cursor: pointer;
+    }
+    .phone-sound:hover { background: rgba(0,0,0,.78); transform: scale(1.06); border-color: rgba(255,255,255,.4); }
+    .phone-sound:active { transform: scale(.96); }
+    .phone-sound .icon-on { display: none; }
+    .phone-sound.is-on { background: var(--primary); border-color: var(--primary); }
+    .phone-sound.is-on .icon-on { display: block; }
+    .phone-sound.is-on .icon-off { display: none; }
+
+    /* float badges around phone */
+    .phone-stage .badge-around {
+      position: absolute;
+      padding: 12px 16px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      font-family: var(--display);
+      font-size: 13.5px;
+      color: var(--ink);
+      display: flex; align-items: center; gap: 10px;
+      z-index: 2;
+      animation: floaty 5s ease-in-out infinite;
+    }
+    .phone-stage .badge-around .ico {
+      width: 30px; height: 30px;
+      border-radius: 8px;
+      background: var(--primary-tint);
+      color: var(--primary);
+      display: grid; place-items: center;
+      flex: 0 0 auto;
+    }
+    .phone-stage .badge-around .ico.green {
+      background: var(--wa-tint); color: var(--wa);
+    }
+    .phone-stage .badge-around b { color: var(--ink); font-weight: 700; display: block; }
+    .phone-stage .badge-around span { display: block; color: var(--ink-mute); font-size: 11.5px; font-weight: 400; }
+    .phone-stage .badge-left { left: -12px; top: 30%; animation-delay: .5s; }
+    .phone-stage .badge-right { right: -12px; bottom: 25%; animation-delay: 1.5s; }
+    @media (max-width: 880px) {
+      .phone-stage .badge-around { display: none; }
+    }
+
+
+    /* ===== PRICING ===== */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(16px, 2vw, 24px);
+      align-items: stretch;
+    }
+    @media (max-width: 880px) {
+      .pricing-grid { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
+    }
+    .plan {
+      position: relative;
+      padding: 32px 28px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      display: flex; flex-direction: column;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .plan:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .plan.featured {
+      background: linear-gradient(160deg, var(--navy-soft) 0%, var(--navy) 100%);
+      border-color: var(--navy);
+      color: #fff;
+      transform: translateY(-12px);
+      box-shadow: var(--shadow-prod);
+    }
+    .plan.featured:hover { transform: translateY(-16px); }
+    @media (max-width: 880px) {
+      .plan.featured { transform: none; }
+      .plan.featured:hover { transform: translateY(-4px); }
+    }
+    .plan .pop-badge {
+      position: absolute;
+      top: -12px; left: 50%;
+      transform: translateX(-50%);
+      padding: 5px 14px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px -6px var(--primary-glow);
+    }
+    .plan-name {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -.015em;
+      margin: 0;
+    }
+    .plan-tag {
+      font-size: 13.5px;
+      color: var(--ink-mute);
+      margin: 4px 0 24px;
+    }
+    .plan.featured .plan-tag { color: rgba(255,255,255,.6); }
+
+    .plan-price {
+      display: flex; align-items: baseline; gap: 6px;
+      margin-bottom: 4px;
+    }
+    .plan-price .strike {
+      font-family: var(--mono);
+      color: var(--ink-faint);
+      font-size: 14px;
+      text-decoration: line-through;
+    }
+    .plan.featured .plan-price .strike { color: rgba(255,255,255,.4); }
+    .plan-price-row {
+      display: flex; align-items: baseline; gap: 4px;
+      margin-bottom: 8px;
+    }
+    .plan-price-row .amount {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 52px;
+      letter-spacing: -.04em;
+      line-height: 1;
+      color: var(--ink);
+      font-feature-settings: "tnum";
+    }
+    .plan.featured .plan-price-row .amount { color: #fff; }
+    .plan-price-row .amount sup {
+      font-size: 18px;
+      vertical-align: super;
+      margin-right: 2px;
+      font-weight: 600;
+    }
+    .plan-price-row .per {
+      font-size: 14px;
+      color: var(--ink-mute);
+    }
+    .plan.featured .plan-price-row .per { color: rgba(255,255,255,.6); }
+
+    .plan-vita {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px;
+      background: var(--wa-tint);
+      color: var(--wa-deep);
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .plan.featured .plan-vita { background: rgba(37,211,102,.15); color: #6FE2A8; }
+
+    .plan ul {
+      list-style: none;
+      padding: 0; margin: 0 0 28px;
+      display: grid; gap: 10px;
+    }
+    .plan ul li {
+      display: grid; grid-template-columns: 18px 1fr; gap: 10px;
+      align-items: start;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .plan.featured ul li { color: rgba(255,255,255,.78); }
+    .plan ul li b { color: var(--ink); font-weight: 600; }
+    .plan.featured ul li b { color: #fff; }
+    .plan ul li svg {
+      width: 18px; height: 18px;
+      color: var(--wa);
+      flex: 0 0 auto;
+      margin-top: 2px;
+    }
+    .plan.featured ul li svg { color: var(--wa-bright); }
+
+    .plan-cta {
+      margin-top: auto;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 18px;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background .2s ease, transform .15s ease;
+    }
+    .plan-cta:hover { background: var(--primary); transform: translateY(-1px); }
+    .plan.featured .plan-cta {
+      background: var(--primary);
+      color: #fff;
+    }
+    .plan.featured .plan-cta:hover { background: #fff; color: var(--navy); }
+
+    .pricing-note {
+      max-width: 720px; margin: 32px auto 0;
+      text-align: center;
+      color: var(--ink-mute);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .pricing-note b { color: var(--ink); font-weight: 600; }
+
+    /* ===== FAQ ===== */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      transition: background .2s ease;
+    }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 22px 0;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(17px, 1.7vw, 20px);
+      letter-spacing: -.015em;
+      color: var(--ink);
+      transition: color .15s ease;
+    }
+    .faq-item summary:hover { color: var(--primary); }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary .plus {
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      display: grid; place-items: center;
+      color: var(--ink-soft);
+      transition: transform .25s ease, background .2s ease, color .2s ease;
+      flex: 0 0 auto;
+    }
+    .faq-item[open] summary .plus {
+      transform: rotate(45deg);
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .faq-body {
+      padding: 0 0 22px;
+      color: var(--ink-soft);
+      font-size: 16px;
+      line-height: 1.65;
+      max-width: 70ch;
+    }
+    .faq-body b { color: var(--ink); font-weight: 600; }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta {
+      padding: clamp(72px, 9vw, 130px) 0 clamp(56px, 7vw, 100px);
+    }
+    .final-card {
+      position: relative;
+      max-width: 980px; margin: 0 auto;
+      padding: clamp(40px, 6vw, 80px) clamp(28px, 5vw, 64px);
+      background: linear-gradient(135deg, #1F3D55 0%, #14293C 50%, #0B1A2A 100%);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-prod);
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+    .final-card::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(50% 70% at 50% 0%, rgba(196, 105, 52, .35), transparent 70%),
+        radial-gradient(40% 50% at 80% 100%, rgba(37, 117, 160, .25), transparent 70%);
+      pointer-events: none;
+    }
+    .final-card > * { position: relative; z-index: 1; }
+    .final-card h2 {
+      color: #fff;
+      font-size: clamp(34px, 5vw, 64px);
+      letter-spacing: -.04em;
+      line-height: 1.02;
+      max-width: 18ch;
+      margin: 0 auto 20px;
+    }
+    .final-card h2 .grad {
+      background: linear-gradient(96deg, #F0AC73 0%, var(--primary) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .final-card p.lead { color: rgba(255,255,255,.7); margin: 0 auto 36px; }
+    .final-card p.lead b { color: #fff; font-weight: 600; }
+
+    .final-card .form-card {
+      background: rgba(255,255,255,.96);
+      box-shadow: 0 30px 80px -20px rgba(0,0,0,.5);
+    }
+    .final-card .form-card .field input { color: var(--ink); }
+    .final-card .form-card .field input::placeholder { color: var(--ink-faint); }
+    .final-card .form-meta { color: rgba(255,255,255,.6); }
+    .final-card .form-meta svg { color: var(--wa-bright); }
+
+    .final-aside-line {
+      margin-top: 28px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .02em;
+    }
+    .final-aside-line b { color: #fff; font-weight: 500; }
+
+    /* ===== SUCCESS ===== */
+    .success {
+      display: none;
+      max-width: 560px; margin: 32px auto 0;
+      padding: 32px;
+      background: var(--wa);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      text-align: left;
+      animation: pop-in .55s cubic-bezier(.2,.8,.2,1);
+    }
+    .success.show { display: block; }
+    @keyframes pop-in {
+      from { opacity: 0; transform: translateY(8px) scale(.98); }
+      to   { opacity: 1; transform: none; }
+    }
+    .success .ok-icon {
+      width: 52px; height: 52px;
+      display: grid; place-items: center;
+      background: #fff;
+      color: var(--wa);
+      border-radius: 50%;
+      margin-bottom: 16px;
+    }
+    .success h3 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: -.025em;
+      margin: 0 0 8px;
+      color: #fff;
+    }
+    .success .pos-row {
+      display: flex; align-items: baseline; gap: 8px;
+      margin-bottom: 16px;
+      font-size: 15px;
+      color: rgba(255,255,255,.85);
+    }
+    .success .pos-row .pos {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 32px;
+      letter-spacing: -.03em;
+      color: #fff;
+    }
+    .success .next {
+      font-size: 14.5px;
+      padding: 14px 16px;
+      background: rgba(0,0,0,.18);
+      border-radius: 12px;
+      margin-bottom: 22px;
+      color: rgba(255,255,255,.9);
+      line-height: 1.55;
+    }
+    .success .next b { color: #fff; font-weight: 600; }
+    .share-block { padding-top: 18px; border-top: 1px solid rgba(255,255,255,.18); }
+    .share-block h4 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 17px;
+      margin: 0 0 4px;
+      color: #fff;
+    }
+    .share-block p { margin: 0 0 12px; font-size: 13.5px; color: rgba(255,255,255,.78); }
+    .share-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .share-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 500;
+      transition: background .2s ease;
+      border: 1px solid rgba(255,255,255,.2);
+    }
+    .share-btn:hover { background: rgba(255,255,255,.22); }
+    .share-btn.primary {
+      background: #fff;
+      color: var(--wa-deep);
+      border-color: #fff;
+    }
+    .share-btn.primary:hover { background: var(--accent); color: var(--ink); }
+
+    /* ===== FOOTER ===== */
+    footer {
+      padding: clamp(40px, 5vw, 64px) 0 clamp(28px, 3vw, 40px);
+      border-top: 1px solid var(--line);
+      background: var(--bg-soft);
+    }
+    footer .wrap-wide {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: clamp(28px, 4vw, 56px);
+      padding: 0 var(--gutter);
+    }
+    @media (max-width: 760px) {
+      footer .wrap-wide { grid-template-columns: 1fr 1fr; }
+    }
+    footer h5 {
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: -.005em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+    footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    footer ul li a {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      transition: color .15s ease;
+    }
+    footer ul li a:hover { color: var(--primary); }
+    footer .colophon {
+      max-width: 32ch;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-mute);
+      margin-top: 14px;
+    }
+    .footer-bottom {
+      max-width: var(--container-wide);
+      margin: 32px auto 0;
+      padding: 24px var(--gutter) 0;
+      border-top: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; gap: 16px;
+      align-items: center; justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--ink-mute);
+      font-family: var(--mono);
+      letter-spacing: -.005em;
+    }
+
+    /* ===== FLOATING CTA ===== */
+    .float-cta {
+      position: fixed;
+      right: clamp(16px, 2vw, 28px);
+      bottom: clamp(16px, 2vw, 28px);
+      z-index: 60;
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 14px 22px 14px 18px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 999px;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -.005em;
+      box-shadow:
+        0 12px 30px -8px var(--primary-glow),
+        0 30px 60px -20px rgba(0,0,0,.25);
+      transition: transform .25s cubic-bezier(.2,.8,.2,1), background .2s ease, box-shadow .25s ease;
+      opacity: 0;
+      transform: translateY(20px) scale(.92);
+      pointer-events: none;
+    }
+    .float-cta.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .float-cta:hover {
+      background: var(--primary-deep);
+      transform: translateY(-2px) scale(1.02);
+      box-shadow:
+        0 16px 40px -10px var(--primary-glow),
+        0 40px 80px -20px rgba(0,0,0,.3);
+    }
+    .float-cta:active { transform: translateY(0) scale(.99); }
+    .float-cta .float-ico {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--primary);
+      display: grid; place-items: center;
+      flex: 0 0 auto;
+      position: relative;
+    }
+    .float-cta .float-ico::before,
+    .float-cta .float-ico::after {
+      content: ""; position: absolute; inset: -4px;
+      border-radius: 50%;
+      border: 2px solid var(--primary);
+      opacity: 0;
+      animation: float-ring 2s ease-out infinite;
+      pointer-events: none;
+    }
+    .float-cta .float-ico::after {
+      animation-delay: 1s;
+    }
+    @keyframes float-ring {
+      0%   { transform: scale(.6); opacity: .6; }
+      80%, 100% { transform: scale(2); opacity: 0; }
+    }
+    .float-cta .float-arrow {
+      transition: transform .25s ease;
+    }
+    .float-cta:hover .float-arrow { transform: translateX(3px); }
+
+    @media (max-width: 540px) {
+      .float-cta {
+        font-size: 14px;
+        padding: 12px 18px 12px 14px;
+      }
+      .float-cta .float-label {
+        display: none;
+      }
+      .float-cta {
+        padding: 14px;
+        gap: 0;
+      }
+      .float-cta .float-arrow { margin-left: 4px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float-cta .float-ico::before,
+      .float-cta .float-ico::after { animation: none; }
+    }
+
+    /* ===== UTILITIES ===== */
+    .reveal {
+      opacity: 0; transform: translateY(20px);
+      transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1);
+    }
+    .reveal.in { opacity: 1; transform: none; }
+    .reveal.delay-1 { transition-delay: .08s; }
+    .reveal.delay-2 { transition-delay: .16s; }
+    .reveal.delay-3 { transition-delay: .24s; }
+    .reveal.delay-4 { transition-delay: .32s; }
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOPBAR ===== -->
+  <div class="topbar" role="region" aria-label="Vagas restantes">
+    <div class="wrap-wide">
+      <span class="pulse" aria-hidden="true"></span>
+      <span class="topbar-msg"><b>50% OFF vitalício</b> · restam <span class="vagas-num" id="topbarVagas">73</span>/100 vagas</span>
+      <div class="topbar-progress" aria-hidden="true">
+        <div class="topbar-progress-fill" id="topbarProgressFill"></div>
+      </div>
+      <span class="topbar-pct" id="topbarPct">27% ocupado</span>
+      <a class="topbar-link" href="#topo">Garantir →</a>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="wrap-wide">
+      <a class="brand" href="#" aria-label="AdsPacing">
+        <img class="brand-img" src="public/img/logos/Logo comprida.png" alt="AdsPacing" />
+      </a>
+
+      <nav class="nav-main" aria-label="Principal">
+        <a href="#pacer-zap" class="nav-link">Pacer.ai no Zap</a>
+        <a href="#produto" class="nav-link">Plataforma</a>
+        <a href="#planos" class="nav-link">Planos</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="nav-cta-row">
+        <a class="nav-secondary" href="#video">Ver demo</a>
+        <a class="nav-cta" href="#topo">
+          Garantir 50% OFF
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="topo">
+      <div class="wrap">
+        <span class="eyebrow-pill reveal">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Lote 01 · <b>50% OFF vitalício</b> pros 100 primeiros</span>
+          <span class="arrow">→</span>
+        </span>
+
+        <h1 class="hero-h1 reveal delay-1">
+          A IA de tráfego que mora no seu <span class="grad">WhatsApp</span>.
+        </h1>
+
+        <p class="hero-sub reveal delay-2">
+          Pergunte sobre suas contas <b>Meta Ads</b> e <b>Google Ads</b> dentro do WhatsApp. O <b>Pacer.ai</b> responde em segundos com diagnóstico e ação. Sem painel, sem dashboard pesado, sem fricção.
+        </p>
+
+        <form id="waitlistForm" class="hero-form reveal delay-3" novalidate>
+          <h2 class="visually-hidden">Inscreva-se na waitlist com 50% OFF vitalício</h2>
+
+          <div class="form-card">
+            <div class="field" id="nameField">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M3 21a9 9 0 0 1 18 0"/></svg>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Seu nome" required aria-label="Nome" />
+            </div>
+            <div class="field-error" data-for="name">Por favor, preencha seu nome.</div>
+
+            <div class="field" id="emailField">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7l8 6 8-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+              <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="seu.melhor@email.com" required aria-label="E-mail" />
+            </div>
+            <div class="field-error" data-for="email">Esse e-mail parece incompleto.</div>
+
+            <div class="field" id="whatsField">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5c-1.2 0-2.4-.2-3.5-.6a1 1 0 0 0-1 .2l-2 2A15 15 0 0 1 6.9 10.5l2-2a1 1 0 0 0 .2-1A11 11 0 0 1 8.5 4 1 1 0 0 0 7.5 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3.5a1 1 0 0 0-1-1z"/></svg>
+              <input id="whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="WhatsApp · (11) 9 9999-9999" required aria-label="WhatsApp" />
+            </div>
+            <div class="field-error" data-for="whats">Confere o DDD e o número.</div>
+
+            <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <button class="cta-inline" type="submit" id="submitBtn">
+              <span class="cta-label">Garantir minha vaga com 50% OFF</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <div class="form-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Sem cartão</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Sem spam</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Cancele quando quiser</span>
+          </div>
+        </form>
+
+        <div class="hero-extras reveal delay-4">
+          <a href="#video">Ver demo de 1 min ↗</a>
+          <span class="sep">·</span>
+          <a href="#produto">Tour da plataforma</a>
+        </div>
+
+      </div>
+
+      <!-- HERO PRODUCT IMAGE -->
+      <div class="hero-product reveal delay-3">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="dots"><span></span><span></span><span></span></span>
+            <span class="url">adspacing.com<b>/dashboard</b></span>
+            <span style="width: 60px;"></span>
+          </div>
+          <div class="browser-screen">
+            <img src="public/img/prints/visaogeral.png" alt="Painel de performance do AdsPacing — Meta Ads + Google Ads consolidados" loading="eager" />
+          </div>
+        </div>
+        <aside class="floating-chat" aria-hidden="true">
+          <div class="fc-head">
+            <div class="fc-avatar">P</div>
+            <div>
+              <div class="fc-name">Pacer.ai</div>
+              <div class="fc-status">online · resposta em 4s</div>
+            </div>
+          </div>
+          <div class="fc-msgs">
+            <div class="bub out">como tão minhas campanhas hoje?</div>
+            <div class="bub in">Spend <span class="num">R$ 2.847</span>. ROAS <span class="pos">3,4x</span>. <b>"BF · Frio"</b> caiu pra <span class="neg">1,2x</span> — pausa ela?</div>
+            <div class="bub out">pausa</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== INTEGRATIONS ===== -->
+    <section class="integrations">
+      <div class="wrap">
+        <h2><b>Conectado</b> com onde sua mídia já roda</h2>
+        <div class="int-row reveal">
+          <span class="int-logo" title="Meta Ads">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M30 18a12 12 0 1 1-24 0 12 12 0 0 1 24 0Z" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M11 22c2-6 4-9 6-9s3 2 5 8" stroke="#1877F2" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M16 22c2-6 4-9 6-9s3 2 5 8" stroke="#1877F2" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+            Meta Ads
+          </span>
+          <span class="int-logo" title="Google Ads">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M14 6 6 22h6l4-8-2-8Z" fill="#FBBC04"/>
+              <path d="M14 6l8 16h-6l-4-8 2-8Z" fill="#4285F4"/>
+              <circle cx="10" cy="26" r="4" fill="#34A853"/>
+            </svg>
+            Google Ads
+          </span>
+          <span class="int-logo" title="WhatsApp">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M30 18a12 12 0 1 1-24 0 12 12 0 0 1 24 0Z" fill="#25D366"/>
+              <path d="M22 19.7c-.3-.2-1.7-.9-2-1s-.5-.1-.7.2-.8 1-1 1.2-.4.2-.7 0a8.3 8.3 0 0 1-4.3-3.7c-.3-.5.3-.5.8-1.7.1-.2 0-.4 0-.5l-.9-2c-.2-.5-.5-.4-.7-.4h-.6a1 1 0 0 0-.8.4 3 3 0 0 0-1 2.3c0 1.4.9 2.7 1 2.8a11 11 0 0 0 4.7 4.2c2.8 1 2.8.7 3.3.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z" fill="#fff"/>
+            </svg>
+            WhatsApp Business
+          </span>
+          <span class="int-logo" style="opacity:.5;" title="Em breve">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="6" y="6" width="24" height="24" rx="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 18h12M18 12v12" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            E mais (em breve)
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-band">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <div class="stat-num"><span class="accent">R$</span> 1,96 <span class="accent">Bi</span></div>
+            <div class="stat-label">em mídia paga rastreada</div>
+          </div>
+          <div class="stat reveal delay-1">
+            <div class="stat-num">7.412</div>
+            <div class="stat-label">gestores ativos</div>
+          </div>
+          <div class="stat reveal delay-2">
+            <div class="stat-num">115</div>
+            <div class="stat-label">nichos atendidos</div>
+          </div>
+          <div class="stat reveal delay-3">
+            <div class="stat-num">4<span class="accent">s</span></div>
+            <div class="stat-label">resposta média do Pacer.ai</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PACER NO ZAP ===== -->
+    <section class="pacer-zap" id="pacer-zap">
+      <div class="wrap">
+        <div class="pz-grid">
+          <div class="pz-text reveal">
+            <span class="eyebrow dark"><span class="dot" aria-hidden="true"></span>Pacer.ai · IA no WhatsApp</span>
+            <h3>Pergunte como gestor.<br/>Receba resposta como <span class="accent">CMO</span>.</h3>
+            <p>O Pacer.ai lê em tempo real suas contas Meta Ads e Google Ads, cruza com seu histórico e responde no WhatsApp como um especialista <b>que conhece sua operação</b>. Não é IA genérica — é treinada sobre os seus dados.</p>
+            <ul class="zig-bullets" style="margin-bottom: 28px;">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Resumo do dia</b> com uma palavra: "resumo"</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Alertas proativos</b> de queda de ROAS, fadiga e gasto fora do alvo</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Pausa, escala, ajusta</b> com confirmação de uma palavra no Zap</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Multi-conta</b> pra agência ou freela: cada cliente, um Pacer.ai</span>
+              </li>
+            </ul>
+            <div class="pz-actions">
+              <a href="#video" class="btn-light">
+                Ver demo de 1 min
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              </a>
+              <a href="#topo" class="btn-ghost-dark">
+                Garantir 50% OFF →
+              </a>
+            </div>
+          </div>
+
+          <div class="pz-art reveal delay-2">
+            <div class="wa-card">
+              <div class="wa-header">
+                <span class="wa-back">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                </span>
+                <div class="wa-avatar">P</div>
+                <div class="wa-meta">
+                  <div class="wa-name">Pacer.ai</div>
+                  <div class="wa-status">online · IA do AdsPacing</div>
+                </div>
+                <div class="wa-actions">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 7l-7 5 7 5V7zM3 5h13v14H3z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
+                </div>
+              </div>
+
+              <div class="wa-thread">
+                <div class="msg out delay-1">
+                  <span class="text">como tão minhas campanhas hoje?</span>
+                  <span class="meta">14:32 <span class="ticks"><svg width="14" height="10" viewBox="0 0 16 10" fill="currentColor" aria-hidden="true"><path d="M11.07.34l1.4 1.4-7.07 7.07-3.54-3.54L3.27 3.86l2.13 2.13zM15.31.34l1.4 1.4L9.64 8.81l-1.4-1.4z"/></svg></span></span>
+                </div>
+                <div class="msg in delay-2">
+                  <span class="text">Spend <span class="num">R$ 2.847</span> (87% da meta diária). ROAS consolidado <span class="pos">3,4x</span>, mas <b>"BF · Conjunto Frio"</b> caiu pra <span class="neg">1,2x</span> — pausa ela ou troca o criativo. Os outros <span class="num">4 conjuntos</span> tão dentro do alvo.</span>
+                  <span class="meta">14:32</span>
+                </div>
+                <div class="msg out delay-3">
+                  <span class="text">tem algum criativo com fadiga?</span>
+                  <span class="meta">14:33 <span class="ticks"><svg width="14" height="10" viewBox="0 0 16 10" fill="currentColor" aria-hidden="true"><path d="M11.07.34l1.4 1.4-7.07 7.07-3.54-3.54L3.27 3.86l2.13 2.13zM15.31.34l1.4 1.4L9.64 8.81l-1.4-1.4z"/></svg></span></span>
+                </div>
+                <div class="msg in delay-4">
+                  <span class="text">Sim, <b>2 com fadiga</b>:
+"Vídeo Depoimento V3" — <span class="num">6 dias</span> rodando, freq <span class="neg">4,8</span> · CTR caiu <span class="neg">38%</span>.
+"Foto Produto B" — CPA <span class="neg">2x</span> acima da média.
+Sugiro <b>pausar os dois</b> e subir variações novas. Preparo o brief?</span>
+                  <span class="meta">14:33</span>
+                </div>
+                <div class="typing" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <div class="wa-input-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                <div class="wa-input-fake">Mensagem</div>
+                <span class="send"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUTO (Zigzag features) ===== -->
+    <section class="editorial" id="produto">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Plataforma · Além do Zap</span>
+          <h2 class="section-title">A IA é a estrela. <span class="accent">A plataforma é a base.</span></h2>
+          <p class="lead">Tudo que o Pacer.ai responde no WhatsApp vem de uma plataforma cheia, em produção. Quando você quiser olhar com calma, ela tá lá. Sem você abrir, ela tá rodando — Meta + Google cruzados, metas, fadiga, relatórios IA.</p>
+        </div>
+
+        <!-- Zig 1: Visão geral -->
+        <div class="zig reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">01</span>Painel cruzado · Meta + Google</span>
+            <h3>Suas campanhas, <span class="accent">um lugar só.</span></h3>
+            <p>Spend, ROAS, CPA, leads e custo por conversão — tudo cruzado entre <b>Meta Ads</b> e <b>Google Ads</b>, sem alternar abas, sem cruzar planilha. É o painel que o Pacer.ai consulta antes de te responder no Zap.</p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Visão consolidada</b> de todas as fontes de mídia paga</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Funnel completo</b> de impressões a conversão</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Filtros por período</b>, conta, conjunto, criativo</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Ver no painel →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-tl">
+              <span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg></span>
+              <span><b>R$ 310,87</b><span>investimento médio/conversão</span></span>
+            </div>
+            <div class="badge-float badge-br">
+              <span class="ico green"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg></span>
+              <span><b>52.536</b><span>impressões hoje</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/dashboard</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/visaogeral.png" alt="Painel de visão geral consolidando Meta Ads e Google Ads" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zig 2: Gráficos -->
+        <div class="zig reverse reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">02</span>Performance · histórico vivo</span>
+            <h3>A história das suas campanhas, <span class="accent">em curva.</span></h3>
+            <p>Como suas campanhas evoluíram dia a dia — investimento, resultado e eficiência num só gráfico. <b>Identifique padrões</b> que o gerenciador esconde atrás de cinco abas.</p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Investimento × resultado</b> sobrepostos</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>CPA</b>, <b>CPL</b> e <b>ROAS</b> em séries históricas</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span>Comparação <b>período a período</b> com 1 clique</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Ver gráficos →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-tr">
+              <span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+              <span><b>+18% MoM</b><span>tendência ROAS</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/graficos</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/graficos.png" alt="Gráficos de performance histórica do AdsPacing" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zig 3: Notificações -->
+        <div class="zig reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">03</span>Notificações proativas</span>
+            <h3>Chega no Zap <span class="accent">antes do prejuízo.</span></h3>
+            <p>Gasto fora do alvo, criativo fadigado, ROAS despencando, meta em risco — você é avisado <b>no momento certo</b>, no canal que você já tem aberto. Você decide o pulso e os limites.</p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Alertas customizáveis</b> por conta e métrica</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Resumo diário, semanal</b> ou só quando importar</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Pausar do Zap</b> com confirmação humana</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Configurar alertas →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-tl">
+              <span class="ico signal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg></span>
+              <span><b>ROAS ↓ 1,6x</b><span>"Lookalike 2%" · 14:22</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/notificacoes</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/notificacoes.png" alt="Central de notificações no WhatsApp do AdsPacing" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zig 4: Relatório IA -->
+        <div class="zig reverse reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">04</span>Relatório IA · sob demanda</span>
+            <h3>"Me dá o relatório do mês" — <span class="accent">vem pronto.</span></h3>
+            <p>Configura uma vez. Pede no Zap (ou no painel) e a IA gera o relatório executivo completo — com narrativa, métricas, painel e próximos passos. Cliente lê e entende. <b>Sem você abrir Excel.</b></p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Período flexível</b>: semana, mês, lançamento, custom</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Análise narrativa</b> · não só números, contexto</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span>Exporta em <b>PDF</b> ou compartilha link de leitura</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Gerar primeiro relatório →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-tr">
+              <span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>
+              <span><b>Gerado em 12s</b><span>narrativa + tabelas</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/relatorios/ia</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/gerar-relatorio-com-ia.png" alt="Geração de relatório com IA no AdsPacing" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zig 5: Metas + Resumo combo -->
+        <div class="zig reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">05</span>Metas com pacing</span>
+            <h3>Define a meta. <span class="accent">A gente acompanha.</span></h3>
+            <p>O sistema mede o ritmo do mês e te avisa <b>no Zap</b> se você está acima, dentro ou abaixo do esperado. <b>Sem precisar lembrar de checar.</b></p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Pacing inteligente</b> ajustado ao histórico do mês</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span>Acompanhamento de <b>vendas, leads, faturamento, agendamentos</b></span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Aviso preditivo</b> de meta em risco · antes do dia 25</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Configurar metas →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-bl">
+              <span class="ico green"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4 12 14.01l-3-3"/></svg></span>
+              <span><b>132% da meta</b><span>faturamento · maio</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/metas</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/metas.png" alt="Painel de metas mensais com pacing" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zig 6: Resumo -->
+        <div class="zig reverse reveal">
+          <div class="zig-text">
+            <span class="zig-eyebrow"><span class="num">06</span>Resumo de mídia paga</span>
+            <h3>Top criativos, <span class="accent">de uma olhada.</span></h3>
+            <p>Veja seus melhores criativos, conjuntos e campanhas ranqueados por performance. <b>Investimento, vendas geradas, custo por conversão</b> — pra você acionar (ou pedir pro Pacer.ai acionar por você).</p>
+            <ul class="zig-bullets">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Ranking automático</b> de criativos por ROAS / CPA</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span>Detecção de <b>fadiga criativa</b> com freq + CTR</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg><span><b>Drilldown</b> por anúncio, conjunto, conta ou criativo</span></li>
+            </ul>
+            <a href="#topo" class="zig-link">Ver ranking →</a>
+          </div>
+          <div class="zig-art">
+            <div class="badge-float badge-tl">
+              <span class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12s4-7 9-7 9 7 9 7-4 7-9 7-9-7-9-7z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <span><b>R$ 154,00</b><span>melhor CPA · "Captura V2"</span></span>
+            </div>
+            <div class="product-frame">
+              <div class="browser-bar">
+                <span class="dots"><span></span><span></span><span></span></span>
+                <span class="url">adspacing.com/resumo</span>
+                <span style="width: 50px;"></span>
+              </div>
+              <div class="product-screen">
+                <img src="public/img/prints/resumo.png" alt="Resumo de mídia paga consolidado" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== USE CASES (Para todos) ===== -->
+    <section class="editorial" style="background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Para todo gestor</span>
+          <h2 class="section-title">Funciona pra <span class="accent">freela, agência</span> e <span class="accent">lançador.</span></h2>
+          <p class="lead">Cada perfil de gestor usa o Pacer.ai de um jeito. O ponto em comum: ninguém abre painel quando o Zap responde mais rápido.</p>
+        </div>
+
+        <div class="usecases-grid">
+          <article class="usecase reveal">
+            <div class="uc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M3 21a9 9 0 0 1 18 0"/></svg>
+            </div>
+            <h4>Freela · 1 a 3 contas</h4>
+            <p>Você atende cliente direto, mantém poucos contratos longos. Quer eficiência por hora trabalhada — manhã + alerta + relatório de mês resolvem 80%.</p>
+            <div class="uc-quote">
+              Acordei, mandei "resumo" e vi que tinha um conjunto sangrando R$ 80 sem conversão. Pausei do banheiro. Antes do café.
+              <span class="author"><b>Rafael M.</b> — gestor freela · São Paulo</span>
+            </div>
+          </article>
+
+          <article class="usecase purple reveal delay-1">
+            <div class="uc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h4>Agência · 5+ contas</h4>
+            <p>Você troca de contexto o dia inteiro entre clientes. Cada conta tem seu Pacer.ai dedicado — você pergunta o nome do cliente, recebe o briefing pronto pra mandar.</p>
+            <div class="uc-quote">
+              Tenho 9 contas. Antes eu abria 9 abas. Agora eu pergunto "como tá a conta X" e em 4s sei. Salvou minha rotina.
+              <span class="author"><b>Camila L.</b> — agência · 9 contas ativas</span>
+            </div>
+          </article>
+
+          <article class="usecase green reveal delay-2">
+            <div class="uc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h4>Lançador · janela curta</h4>
+            <p>Em lançamento, painel é fricção. Pergunta no Zap a cada 2h, recebe a métrica que importa pra essa fase, decide. A IA aprende qual KPI é o seu KPI.</p>
+            <div class="uc-quote">
+              Em lançamento eu não tenho tempo de abrir gerenciador. Pergunto "como tá CPL e taxa?" e ele já sugere onde botar mais grana.
+              <span class="author"><b>Diego T.</b> — especialista em lançamento</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VIDEO ===== -->
+    <section class="editorial" id="video">
+      <div class="wrap">
+        <div class="video-section-grid">
+          <div class="video-text reveal">
+            <span class="eyebrow"><span class="dot"></span>Demo · 1 minuto</span>
+            <h2 class="section-title">Veja o Pacer.ai <span class="accent">respondendo no Zap.</span></h2>
+            <p class="lead">Sem corte. Sem dashboard. Gestor pergunta no WhatsApp, IA responde olhando dados reais das contas conectadas.</p>
+            <ul class="zig-bullets">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Gravado direto do app</b> · sem edição de dados</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span>Resposta da IA em <b>menos de 5 segundos</b></span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>
+                <span><b>Cenário real</b> de gestor de tráfego brasileiro</span>
+              </li>
+            </ul>
+            <a href="#topo" class="zig-link">Garantir minha vaga →</a>
+          </div>
+
+          <div class="phone-stage reveal delay-1">
+            <div class="badge-around badge-left">
+              <span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></span>
+              <span><b>4s</b><span>resposta média</span></span>
+            </div>
+            <div class="badge-around badge-right">
+              <span class="ico green"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg></span>
+              <span><b>ROAS 3,4x</b><span>resposta IA</span></span>
+            </div>
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <span class="phone-tag">Pacer.ai · demo</span>
+                <video
+                  class="phone-video"
+                  id="demoVideo"
+                  src="public/mp4/demo.mp4"
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  aria-label="Demo do Pacer.ai no WhatsApp"
+                ></video>
+                <button class="phone-sound" id="soundToggle" type="button" aria-label="Ativar som do vídeo">
+                  <svg class="icon-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+                    <line x1="23" y1="9" x2="17" y2="15"/>
+                    <line x1="17" y1="9" x2="23" y2="15"/>
+                  </svg>
+                  <svg class="icon-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="editorial" id="planos">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Preços de fundador · 50% OFF vitalício</span>
+          <h2 class="section-title">Você fica com <span class="accent">metade do preço</span> pra sempre.</h2>
+          <p class="lead">O preço de fundador <b>nunca aumenta</b> enquanto sua assinatura estiver ativa. Sem fidelidade. Cancela com um clique a qualquer momento.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan reveal">
+            <h3 class="plan-name">Starter</h3>
+            <p class="plan-tag">Pra quem tá começando ou roda 1 conta</p>
+            <div class="plan-price"><span class="strike">de R$ 297/mês</span></div>
+            <div class="plan-price-row">
+              <span class="amount"><sup>R$</sup>148</span>
+              <span class="per">/mês</span>
+            </div>
+            <span class="plan-vita">★ vitalício · 50% off</span>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Pacer.ai no WhatsApp</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>1 conta Meta + 1 conta Google</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Dashboard cruzado</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Notificações diárias</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Suporte e-mail · 24h</span></li>
+            </ul>
+            <a href="#topo" class="plan-cta">Garantir Starter →</a>
+          </article>
+
+          <article class="plan featured reveal delay-1">
+            <span class="pop-badge">Mais escolhido</span>
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-tag">A escolha de 8 em cada 10 gestores</p>
+            <div class="plan-price"><span class="strike">de R$ 397/mês</span></div>
+            <div class="plan-price-row">
+              <span class="amount"><sup>R$</sup>198</span>
+              <span class="per">/mês</span>
+            </div>
+            <span class="plan-vita">★ vitalício · 50% off</span>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Starter, mais:</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Até 5 contas</b> (Meta/Google)</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Detecção de <b>fadiga criativa</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Metas com pacing</b> + alertas preditivos</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Relatórios IA sob demanda</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Suporte WhatsApp · 4h</span></li>
+            </ul>
+            <a href="#topo" class="plan-cta">Garantir Pro →</a>
+          </article>
+
+          <article class="plan reveal delay-2">
+            <h3 class="plan-name">Scale</h3>
+            <p class="plan-tag">Agência ou operação multi-conta</p>
+            <div class="plan-price"><span class="strike">de R$ 497/mês</span></div>
+            <div class="plan-price-row">
+              <span class="amount"><sup>R$</sup>248</span>
+              <span class="per">/mês</span>
+            </div>
+            <span class="plan-vita">★ vitalício · 50% off</span>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Pro, mais:</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Contas ilimitadas</b></span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Alerta multi-cliente no Zap</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>White-label</b> de relatórios</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Suporte WhatsApp · 1h prioritário</span></li>
+            </ul>
+            <a href="#topo" class="plan-cta">Garantir Scale →</a>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          <b>O preço de fundador nunca aumenta</b> enquanto sua assinatura estiver ativa. Sem fidelidade — troca de plano (Starter ↔ Pro ↔ Scale) e o desconto vitalício te acompanha.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="editorial" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow"><span class="dot"></span>Perguntas frequentes</span>
+          <h2 class="section-title">Tira <span class="accent">a última dúvida</span> aqui.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>
+              Por que waitlist e não compra direto?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Estamos liberando acesso por convite, em lotes, pra garantir suporte premium aos 100 primeiros gestores brasileiros. Quando sua vaga abrir, te avisamos no WhatsApp em até 10 dias e seu cupom vitalício de <b>50% OFF</b> é aplicado automaticamente.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              50% OFF vitalício é pegadinha?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Não. O preço de fundador <b>nunca aumenta</b> enquanto sua assinatura estiver ativa. Você pode trocar de plano (Starter ↔ Pro ↔ Scale) que o desconto te acompanha. A única forma de perder é cancelando — então é seu, pra sempre, enquanto você quiser.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Quando libera o acesso pra mim?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Estimativa de <b>5 a 10 dias</b> após a inscrição. Liberamos em lotes, na ordem de inscrição. Você recebe o link de acesso direto no WhatsApp cadastrado.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              E se eu não gostar?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Sem fidelidade. Sem multa. Sem letra miúda. <b>Cancela com 1 clique</b> no painel a qualquer momento. Inclusive antes de virar a próxima cobrança.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Funciona pro meu nicho?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Provavelmente sim — hoje atendemos <b>115 nichos</b>. E-commerce, infoproduto, lançamento, mentoria, serviço local, agência, SaaS, captação de leads, dropshipping, curso, evento. Se roda Meta Ads ou Google Ads, funciona.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Funciona se eu rodar só Meta? Ou só Google?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Funciona com qualquer combinação. Conecta só Meta, só Google ou os dois. O Pacer.ai responde em cima do que você conectou. Pode adicionar a outra fonte depois — o vitalício te acompanha.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como o Pacer.ai sabe os números das minhas contas?
+              <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-body">Você conecta Meta Ads e Google Ads via login oficial — leva 2 minutos. A IA lê os dados em tempo real (somente leitura, <b>nunca executa ação sem você confirmar</b>) e responde com base neles. Não é IA genérica: é um modelo treinado em cima dos seus dados reais e do contexto do seu negócio.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta" id="final">
+      <div class="wrap">
+        <div class="final-card reveal">
+          <span class="eyebrow dark"><span class="dot"></span>Última chamada · Lote 01 · Fundadores</span>
+          <h2>Suas próximas decisões de tráfego <span class="grad">vivem no seu Zap.</span></h2>
+          <p class="lead">Mais <b id="vagasFinal">73</b> gestores entram com 50% OFF vitalício. Quando a centésima vaga for ocupada, o lote fecha e o preço cheio entra em vigor.</p>
+
+          <form id="waitlistFormFinal" novalidate style="max-width: 460px; margin: 0 auto;">
+            <div class="form-card">
+              <div class="field" id="nameField2">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M3 21a9 9 0 0 1 18 0"/></svg>
+                <input id="name2" name="name" type="text" autocomplete="name" placeholder="Seu nome" required aria-label="Nome" />
+              </div>
+              <div class="field-error" data-for="name2">Por favor, preencha seu nome.</div>
+
+              <div class="field" id="emailField2">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7l8 6 8-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+                <input id="email2" name="email" type="email" inputmode="email" autocomplete="email" placeholder="seu.melhor@email.com" required aria-label="E-mail" />
+              </div>
+              <div class="field-error" data-for="email2">Esse e-mail parece incompleto.</div>
+
+              <div class="field" id="whatsField2">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 15.5c-1.2 0-2.4-.2-3.5-.6a1 1 0 0 0-1 .2l-2 2A15 15 0 0 1 6.9 10.5l2-2a1 1 0 0 0 .2-1A11 11 0 0 1 8.5 4 1 1 0 0 0 7.5 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3.5a1 1 0 0 0-1-1z"/></svg>
+                <input id="whats2" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="WhatsApp · (11) 9 9999-9999" required aria-label="WhatsApp" />
+              </div>
+              <div class="field-error" data-for="whats2">Confere o DDD e o número.</div>
+
+              <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <button class="cta-inline" type="submit">
+                <span class="cta-label">Garantir minha vaga com 50% OFF</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div class="form-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Sem cartão</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Sem spam</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L20 7"/></svg>Cancele quando quiser</span>
+            </div>
+          </form>
+
+          <p class="final-aside-line"><b>100 vagas</b> no Lote 01. Nenhuma a mais. Quando a centésima for ocupada, o cupom é arquivado.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FLOATING CTA (pulsante, scroll pro form final) ===== -->
+  <a class="float-cta" id="floatCta" href="#final" aria-label="Garantir minha vaga com 50% OFF">
+    <span class="float-ico" aria-hidden="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+    </span>
+    <span class="float-label">Garantir minha vaga · 50% OFF</span>
+    <svg class="float-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+  </a>
+
+  <footer>
+    <div class="wrap-wide">
+      <div>
+        <a class="brand" href="#" aria-label="AdsPacing">
+          <img class="brand-img" src="public/img/logos/Logo comprida.png" alt="AdsPacing" style="height: 36px;" />
+        </a>
+        <p class="colophon">A IA de tráfego que mora no seu WhatsApp. Feito por gestores brasileiros, pra gestores brasileiros.</p>
+      </div>
+
+      <div>
+        <h5>Plataforma</h5>
+        <ul>
+          <li><a href="#pacer-zap">Pacer.ai no Zap</a></li>
+          <li><a href="#produto">Funcionalidades</a></li>
+          <li><a href="#video">Demo</a></li>
+          <li><a href="#planos">Planos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Recursos</h5>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="https://adspacing.com" target="_blank" rel="noopener">Site institucional ↗</a></li>
+          <li><a href="mailto:contato@adspacing.io">contato@adspacing.io</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Tech Pacer · AdsPacing</span>
+      <span>Feito em São Paulo · Brasil</span>
+    </div>
+  </footer>
+
+  <script>
+    /* ============================================================
+       AdsPacing — landing waitlist
+       POST → Apps Script (Google Sheets/Workspace)
+       Em sucesso: redirect para obrigado.html
+       ============================================================ */
+    const WAITLIST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxNPwCPK2snJ0B7sX4iksTf67zMve7tOnxv_uUI8THK6qq-LTjoyQSbY8NXVsPNKR9T/exec';
+    const REDIRECT_ON_SUCCESS = 'obrigado.html';
+    const VAGAS_TOTAIS    = 100;
+    const VAGAS_RESTANTES = 73;
+
+    document.getElementById('topbarVagas').textContent = VAGAS_RESTANTES;
+    document.getElementById('vagasFinal').textContent  = VAGAS_RESTANTES;
+    document.getElementById('year').textContent        = new Date().getFullYear();
+
+    /* progress bar do topbar — preenche depois do mount pra animar */
+    const ocupadoPct = Math.round(((VAGAS_TOTAIS - VAGAS_RESTANTES) / VAGAS_TOTAIS) * 100);
+    document.getElementById('topbarPct').textContent = ocupadoPct + '% ocupado';
+    requestAnimationFrame(() => {
+      document.getElementById('topbarProgressFill').style.width = ocupadoPct + '%';
+    });
+
+    /* ----- helpers de validação ----- */
+    const isValidName  = (v) => String(v).trim().length >= 2;
+    const isValidEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(v).trim());
+    const onlyDigits   = (v) => String(v).replace(/\D+/g, '');
+    const isValidWhats = (v) => {
+      const d = onlyDigits(v);
+      if (d.length === 10 || d.length === 11) return true;
+      if ((d.length === 12 || d.length === 13) && d.startsWith('55')) return true;
+      return false;
+    };
+    /* devolve no formato E.164 esperado pelo backend, ex.: +5535910173430 */
+    const toE164BR = (v) => {
+      const d = onlyDigits(v);
+      if (d.length === 10 || d.length === 11) return '+55' + d;
+      if ((d.length === 12 || d.length === 13) && d.startsWith('55')) return '+' + d;
+      return '+' + d;
+    };
+    const formatWhatsBR = (v) => {
+      const d = onlyDigits(v).slice(0, 11);
+      if (d.length <= 2)  return d;
+      if (d.length <= 6)  return `(${d.slice(0,2)}) ${d.slice(2)}`;
+      if (d.length <= 10) return `(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`;
+      return `(${d.slice(0,2)}) ${d.slice(2,3)} ${d.slice(3,7)}-${d.slice(7)}`;
+    };
+
+    function bindWhatsMask(input) {
+      if (!input) return;
+      input.addEventListener('input', (e) => {
+        const start = e.target.selectionStart;
+        const before = e.target.value;
+        e.target.value = formatWhatsBR(e.target.value);
+        if (start === before.length) e.target.setSelectionRange(e.target.value.length, e.target.value.length);
+      });
+    }
+    ['whats','whats2'].forEach(id => bindWhatsMask(document.getElementById(id)));
+
+    ['name','email','whats','name2','email2','whats2'].forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener('input', () => el.closest('.field')?.classList.remove('invalid'));
+    });
+
+    async function handleSubmit(form) {
+      const nameEl  = form.querySelector('input[name="name"]');
+      const emailEl = form.querySelector('input[type="email"]');
+      const whatsEl = form.querySelector('input[type="tel"]');
+      const honeyEl = form.querySelector('input[name="company"]');
+      const submitBtn = form.querySelector('button[type="submit"]');
+
+      // honeypot — bot fills hidden field, finge sucesso e descarta
+      if (honeyEl && honeyEl.value.trim() !== '') {
+        window.location.href = REDIRECT_ON_SUCCESS;
+        return;
+      }
+
+      // valida
+      let valid = true;
+      const nameField  = nameEl.closest('.field');
+      const emailField = emailEl.closest('.field');
+      const whatsField = whatsEl.closest('.field');
+
+      if (!isValidName(nameEl.value))   { nameField.classList.add('invalid');  valid = false; }
+      if (!isValidEmail(emailEl.value)) { emailField.classList.add('invalid'); valid = false; }
+      if (!isValidWhats(whatsEl.value)) { whatsField.classList.add('invalid'); valid = false; }
+      if (!valid) {
+        const firstInvalid = form.querySelector('.field.invalid input');
+        firstInvalid && firstInvalid.focus();
+        return;
+      }
+
+      const payload = {
+        name:  nameEl.value.trim(),
+        phone: toE164BR(whatsEl.value),
+        email: emailEl.value.trim().toLowerCase(),
+        source: 'waitlist-pre-release',
+        ts:     new Date().toISOString(),
+        ua:     navigator.userAgent,
+        ref:    document.referrer || null,
+      };
+
+      submitBtn.setAttribute('disabled', 'true');
+      const lbl = submitBtn.querySelector('.cta-label');
+      const original = lbl ? lbl.textContent : submitBtn.textContent;
+      if (lbl) lbl.textContent = 'Garantindo sua vaga…'; else submitBtn.textContent = 'Garantindo sua vaga…';
+
+      try {
+        // Apps Script aceita Content-Type text/plain (evita CORS preflight)
+        // e parseia JSON via e.postData.contents
+        const r = await fetch(WAITLIST_ENDPOINT, {
+          method: 'POST',
+          mode:   'cors',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            name:  payload.name,
+            phone: payload.phone,
+            email: payload.email,
+          }),
+        });
+
+        if (!r.ok) throw new Error('Apps Script respondeu ' + r.status);
+
+        // TODO PIXEL: disparar evento de Lead aqui (Meta Pixel + GA4)
+        // fbq && fbq('track', 'Lead');
+        // gtag && gtag('event', 'generate_lead');
+
+        // persiste pra obrigado.html ler e mostrar nome do usuário
+        try {
+          sessionStorage.setItem('adspacing_lead', JSON.stringify(payload));
+        } catch (_) { /* storage bloqueado */ }
+
+        window.location.href = REDIRECT_ON_SUCCESS;
+      } catch (err) {
+        console.error('[waitlist] erro no envio', err);
+        submitBtn.removeAttribute('disabled');
+        if (lbl) lbl.textContent = 'Tentar de novo →'; else submitBtn.textContent = 'Tentar de novo →';
+      }
+    }
+
+    document.getElementById('waitlistForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      handleSubmit(e.currentTarget);
+    });
+    document.getElementById('waitlistFormFinal').addEventListener('submit', (e) => {
+      e.preventDefault();
+      handleSubmit(e.currentTarget);
+    });
+
+    /* ----- demo video (HTML5 nativo, auto-hospedado) -----
+       autoplay muted + loop + playsinline. Pausa quando sai do viewport. */
+    const demoVideo = document.getElementById('demoVideo');
+    const soundBtn  = document.getElementById('soundToggle');
+
+    if (demoVideo) {
+      // play/pause baseado em visibilidade
+      const vio = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            demoVideo.play().catch(() => { /* autoplay bloqueado */ });
+          } else {
+            demoVideo.pause();
+          }
+        });
+      }, { threshold: 0.35 });
+      vio.observe(demoVideo);
+
+      // toggle de som
+      soundBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        demoVideo.muted = !demoVideo.muted;
+        soundBtn.classList.toggle('is-on', !demoVideo.muted);
+        soundBtn.setAttribute(
+          'aria-label',
+          demoVideo.muted ? 'Ativar som do vídeo' : 'Silenciar vídeo'
+        );
+        if (!demoVideo.muted && demoVideo.paused) {
+          demoVideo.play().catch(() => {});
+        }
+      });
+    }
+
+    /* ----- reveal on scroll ----- */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ----- âncora "topo" -> form do hero ----- */
+    document.querySelectorAll('a[href="#topo"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const heroForm = document.getElementById('waitlistForm');
+        heroForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const inp = heroForm.querySelector('input[name="name"]');
+        if (inp) inp.focus({ preventScroll: true });
+      });
+    });
+
+    /* ----- floating CTA -> form do final ----- */
+    const floatCta = document.getElementById('floatCta');
+    floatCta.addEventListener('click', (e) => {
+      e.preventDefault();
+      const finalForm = document.getElementById('waitlistFormFinal');
+      finalForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => {
+        const inp = finalForm.querySelector('input[name="name"]');
+        if (inp) inp.focus({ preventScroll: true });
+      }, 600);
+    });
+
+    // só aparece após o usuário rolar 60% da viewport e some quando o form final entra na tela
+    const finalSection = document.getElementById('final');
+    let floatActive = false;
+    function updateFloat() {
+      const scrolled = window.scrollY > window.innerHeight * 0.6;
+      const finalRect = finalSection.getBoundingClientRect();
+      const finalVisible = finalRect.top < window.innerHeight * 0.85 && finalRect.bottom > 0;
+      const shouldShow = scrolled && !finalVisible;
+      if (shouldShow !== floatActive) {
+        floatCta.classList.toggle('is-visible', shouldShow);
+        floatActive = shouldShow;
+      }
+    }
+    window.addEventListener('scroll', updateFloat, { passive: true });
+    window.addEventListener('resize', updateFloat);
+    updateFloat();
+  </script>
+</body>
+</html>

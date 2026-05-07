@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#14293C" />
+
+  <title>Parabéns! Falta apenas 1 passo · AdsPacing</title>
+  <meta name="description" content="Sua vaga na waitlist do AdsPacing foi confirmada. Falta só 1 passo: entrar no grupo VIP do WhatsApp." />
+  <meta name="robots" content="noindex,nofollow" />
+
+  <link rel="icon" type="image/png" href="public/img/logos/logoquadrada.png" />
+  <link rel="shortcut icon" type="image/png" href="public/img/logos/logoquadrada.png" />
+  <link rel="apple-touch-icon" href="public/img/logos/logoquadrada.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:           #FFFFFF;
+      --bg-soft:      #FAFAF7;
+      --ink:          #0A0A0A;
+      --ink-soft:     #3F3F46;
+      --ink-mute:     #6B6B72;
+      --line:         #E8E6DF;
+      --line-strong:  #CFCBC0;
+
+      --primary:      #C46934;
+      --primary-deep: #A55323;
+      --primary-tint: #FBF1E9;
+      --primary-glow: rgba(196, 105, 52, .28);
+
+      --navy:         #14293C;
+      --navy-deep:    #0B1A2A;
+      --navy-soft:    #1F3D55;
+      --mid-blue:     #2575A0;
+
+      --wa:           #128C56;
+      --wa-bright:    #25D366;
+      --wa-deep:      #0C6A40;
+      --wa-tint:      #E6F4EE;
+
+      --display: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --sans:    'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --mono:    'Geist Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100vh;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 16px;
+      font-feature-settings: "ss01","ss03","cv11";
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      display: flex; flex-direction: column;
+    }
+    img, svg { display: block; max-width: 100%; }
+    button { font: inherit; cursor: pointer; border: 0; background: transparent; color: inherit; }
+    a { color: inherit; text-decoration: none; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; width: 100%; }
+
+    /* ===== TOP / HEADER ===== */
+    .topnav {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    .topnav .wrap-wide {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex; align-items: center;
+    }
+    .brand-img { height: 36px; width: auto; display: block; }
+    .pill-step {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px;
+      background: var(--primary-tint);
+      border: 1px solid rgba(196,105,52,.25);
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .04em;
+      color: var(--primary-deep);
+      font-weight: 600;
+    }
+    .pill-step .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--primary);
+      animation: pulse 2.4s ease-out infinite;
+      position: relative;
+    }
+    .pill-step .dot::after {
+      content:""; position:absolute; inset:-3px; border-radius:50%;
+      background: var(--primary); opacity:.4;
+      animation: pulse 2.4s ease-out infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(.6); opacity: .55; }
+      80%, 100% { transform: scale(2); opacity: 0; }
+    }
+
+    /* ===== MAIN ===== */
+    main {
+      flex: 1;
+      padding: clamp(48px, 7vw, 96px) 0 clamp(48px, 6vw, 80px);
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+    }
+    main::before {
+      content: ""; position: absolute;
+      left: 50%; top: -180px; transform: translateX(-50%);
+      width: 1100px; height: 600px;
+      background:
+        radial-gradient(60% 60% at 50% 50%, rgba(196,105,52,.16), transparent 70%),
+        radial-gradient(50% 50% at 80% 50%, rgba(37,117,160,.10), transparent 70%);
+      filter: blur(20px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    main .wrap { position: relative; z-index: 1; }
+
+    /* ===== PROGRESS ===== */
+    .progress-card {
+      max-width: 540px;
+      margin: 0 auto 36px;
+      padding: 22px 26px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 4px 8px -2px rgba(10,10,15,.04), 0 18px 40px -16px rgba(10,10,15,.10);
+      text-align: left;
+    }
+    .progress-row {
+      display: flex; align-items: baseline; justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+    .progress-row .label {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .04em;
+      color: var(--ink-mute);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .progress-row .pct {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -.02em;
+      color: var(--primary);
+      font-feature-settings: "tnum";
+    }
+    .progress-bar {
+      height: 10px;
+      background: var(--bg-soft);
+      border-radius: 999px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid var(--line);
+    }
+    .progress-bar .fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary) 0%, #DA8550 100%);
+      border-radius: 999px;
+      transition: width 1.6s cubic-bezier(.2,.8,.2,1);
+      position: relative;
+      overflow: hidden;
+    }
+    .progress-bar .fill::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.45) 50%, transparent 70%);
+      transform: translateX(-100%);
+      animation: shimmer 2s ease-in-out infinite;
+      animation-delay: 1.6s;
+    }
+    @keyframes shimmer {
+      to { transform: translateX(100%); }
+    }
+    .progress-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--ink-mute);
+    }
+    .progress-meta b { color: var(--ink); font-weight: 600; }
+
+    /* ===== HEADLINE ===== */
+    h1 {
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: clamp(32px, 5.4vw, 60px);
+      letter-spacing: -.04em;
+      line-height: 1.02;
+      color: var(--ink);
+      margin: 0 auto 20px;
+      max-width: 16ch;
+    }
+    h1 .grad {
+      background: linear-gradient(96deg, var(--primary) 0%, #DA8550 60%, var(--mid-blue) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .lead {
+      max-width: 56ch;
+      margin: 0 auto;
+      font-size: clamp(16px, 1.4vw, 18.5px);
+      line-height: 1.6;
+      color: var(--ink-soft);
+    }
+    .lead b { color: var(--ink); font-weight: 600; }
+    .lead em { color: var(--primary-deep); font-style: normal; font-weight: 600; }
+
+    .hello {
+      margin-bottom: 12px;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--ink-mute);
+      letter-spacing: -.005em;
+    }
+    .hello b { color: var(--ink); font-weight: 700; }
+
+    /* ===== CTA ===== */
+    .cta-block {
+      margin-top: clamp(36px, 5vw, 56px);
+      padding: clamp(28px, 4vw, 44px) clamp(20px, 4vw, 36px);
+      background: linear-gradient(160deg, #1F3D55 0%, #14293C 60%, #0B1A2A 100%);
+      border-radius: 24px;
+      box-shadow: 0 30px 60px -20px rgba(20,41,60,.4), 0 0 0 1px rgba(255,255,255,.04);
+      color: #fff;
+      text-align: center;
+      max-width: 620px;
+      margin-left: auto; margin-right: auto;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-block::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(50% 60% at 50% 0%, rgba(196,105,52,.30), transparent 70%),
+        radial-gradient(40% 40% at 90% 100%, rgba(37,117,160,.20), transparent 70%);
+      pointer-events: none;
+    }
+    .cta-block > * { position: relative; z-index: 1; }
+    .cta-block .step-num {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px;
+      background: rgba(196,105,52,.18);
+      color: #F0AC73;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 18px;
+      border: 1px solid rgba(240,172,115,.3);
+    }
+    .cta-block h2 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(24px, 3.4vw, 36px);
+      letter-spacing: -.03em;
+      line-height: 1.05;
+      margin: 0 0 14px;
+      color: #fff;
+    }
+    .cta-block h2 .accent { color: #F0AC73; }
+    .cta-block p {
+      max-width: 50ch;
+      margin: 0 auto 28px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: rgba(255,255,255,.78);
+    }
+    .cta-block p b { color: #fff; font-weight: 600; }
+
+    .wa-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 18px 32px;
+      background: var(--wa-bright);
+      color: #fff;
+      border-radius: 14px;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: clamp(16px, 1.7vw, 19px);
+      letter-spacing: -.005em;
+      text-transform: uppercase;
+      box-shadow: 0 16px 40px -12px rgba(37,211,102,.55), 0 0 0 4px rgba(37,211,102,.15);
+      transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+      position: relative;
+      overflow: hidden;
+      animation: cta-pulse 2.4s ease-in-out infinite;
+    }
+    @keyframes cta-pulse {
+      0%, 100% { box-shadow: 0 16px 40px -12px rgba(37,211,102,.55), 0 0 0 4px rgba(37,211,102,.15); }
+      50% { box-shadow: 0 18px 50px -10px rgba(37,211,102,.7), 0 0 0 12px rgba(37,211,102,0); }
+    }
+    .wa-btn::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.4) 50%, transparent 70%);
+      transform: translateX(-110%);
+      transition: transform .9s ease;
+    }
+    .wa-btn:hover::before { transform: translateX(110%); }
+    .wa-btn:hover { background: #1FBE5C; transform: translateY(-2px); }
+    .wa-btn:active { transform: translateY(0); }
+
+    .cta-foot {
+      margin-top: 18px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: rgba(255,255,255,.55);
+      letter-spacing: .02em;
+    }
+    .cta-foot b { color: #fff; font-weight: 500; }
+
+    .countdown {
+      margin-top: 22px;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 14px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: rgba(255,255,255,.85);
+      letter-spacing: .02em;
+    }
+    .countdown b { color: #fff; font-weight: 600; }
+    .countdown .ring {
+      width: 14px; height: 14px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,.3);
+      border-top-color: #F0AC73;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ===== STEPS BELOW ===== */
+    .next-steps {
+      margin: clamp(48px, 6vw, 72px) auto 0;
+      max-width: 760px;
+      text-align: left;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 760px) {
+      .next-steps { grid-template-columns: 1fr; }
+    }
+    .step {
+      padding: 22px;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      display: grid; gap: 8px;
+    }
+    .step .step-num-mark {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: .12em;
+      color: var(--primary);
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .step h4 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -.015em;
+      color: var(--ink);
+      margin: 0;
+    }
+    .step p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+      background: var(--bg-soft);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: -.005em;
+      color: var(--ink-mute);
+    }
+    footer .wrap {
+      max-width: 1240px;
+      display: flex; flex-wrap: wrap; gap: 14px;
+      align-items: center; justify-content: space-between;
+    }
+    footer a {
+      color: var(--ink-mute);
+      transition: color .15s ease;
+    }
+    footer a:hover { color: var(--primary); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOPNAV ===== -->
+  <header class="topnav">
+    <div class="wrap-wide">
+      <a class="brand" href="index.html" aria-label="AdsPacing">
+        <img class="brand-img" src="public/img/logos/Logo comprida.png" alt="AdsPacing" />
+      </a>
+      <span class="pill-step">
+        <span class="dot" aria-hidden="true"></span>
+        Falta 1 passo pra finalizar
+      </span>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <p class="hello" id="hello">Olá! Sua vaga foi confirmada.</p>
+
+      <h1>PARABÉNS, agora <span class="grad">falta apenas 1 passo</span>...</h1>
+
+      <p class="lead">
+        Esse próximo passo é <em>obrigatório</em> para você receber o link de acesso ao Pacer.ai e o cupom de <b>50% OFF vitalício</b> assim que sua vaga for liberada (em até 10 dias).
+      </p>
+
+      <!-- progresso -->
+      <div class="progress-card" style="margin-top: 36px;">
+        <div class="progress-row">
+          <span class="label">Progresso da inscrição</span>
+          <span class="pct" id="pctNum">98%</span>
+        </div>
+        <div class="progress-bar"><div class="fill" id="progressFill"></div></div>
+        <p class="progress-meta">Falta só você <b>entrar no grupo VIP do WhatsApp</b> dos fundadores do AdsPacing.</p>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-block" id="ctaBlock">
+        <span class="step-num">★ Passo 02 de 02 · Obrigatório</span>
+
+        <h2>Entre no <span class="accent">grupo VIP</span> dos fundadores agora.</h2>
+        <p>É no grupo que você vai receber em primeira mão o <b>link de acesso</b>, o <b>cupom vitalício</b> e atualizações exclusivas do lançamento. Sem grupo, sem cupom.</p>
+
+        <a class="wa-btn" id="waBtn" href="https://chat.whatsapp.com/E922HSoMmJ30IUJYhwqnAW" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M.5 23.5l1.6-5.9A11.5 11.5 0 1 1 6.6 22l-6.1 1.5zM12 2.4A9.6 9.6 0 0 0 3.7 17l-1 3.6 3.7-.9A9.6 9.6 0 1 0 12 2.4zm5.7 12.1c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.9 1.1-.4.1-.6 0a7.8 7.8 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.4 3.9c2.6 1 2.6.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/>
+          </svg>
+          ENTRAR NO GRUPO
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+
+        <p class="cta-foot">Clicando no botão acima você é redirecionado para o <b>grupo do WhatsApp</b>.</p>
+
+        <div class="countdown" aria-live="polite">
+          <span class="ring" aria-hidden="true"></span>
+          <span>Você será redirecionado em <b id="cdNum">10</b>s…</span>
+        </div>
+      </div>
+
+      <!-- Próximos passos -->
+      <div class="next-steps">
+        <div class="step">
+          <span class="step-num-mark">01 · Agora</span>
+          <h4>Entre no grupo VIP</h4>
+          <p>Clique no botão verde acima e fica <b>1 minutinho</b> com a gente.</p>
+        </div>
+        <div class="step">
+          <span class="step-num-mark">02 · Em até 10 dias</span>
+          <h4>Receba o convite</h4>
+          <p>Te avisamos no Zap quando sua vaga abrir, com o link de acesso pronto.</p>
+        </div>
+        <div class="step">
+          <span class="step-num-mark">03 · Onboarding</span>
+          <h4>Conecta + ativa o cupom</h4>
+          <p>Conecta Meta e/ou Google em 2 minutos · cupom vitalício aplicado.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> AdsPacing · Tech Pacer</span>
+      <span><a href="index.html">← voltar pra home</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const WA_GROUP = 'https://chat.whatsapp.com/E922HSoMmJ30IUJYhwqnAW';
+    const REDIRECT_AFTER_SECONDS = 10;
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* progress bar fill */
+    requestAnimationFrame(() => {
+      document.getElementById('progressFill').style.width = '98%';
+    });
+
+    /* personaliza o "Olá!" se temos lead salvo */
+    try {
+      const lead = JSON.parse(sessionStorage.getItem('adspacing_lead') || 'null');
+      if (lead && lead.name) {
+        const firstName = lead.name.split(' ')[0];
+        document.getElementById('hello').innerHTML =
+          `Olá, <b>${firstName}</b>! Sua vaga foi confirmada.`;
+      }
+    } catch (_) { /* sem dados, mantém genérico */ }
+
+    /* ===== countdown + auto redirect ===== */
+    const cdEl  = document.getElementById('cdNum');
+    let secs = REDIRECT_AFTER_SECONDS;
+    const t = setInterval(() => {
+      secs -= 1;
+      if (secs <= 0) {
+        clearInterval(t);
+        window.location.href = WA_GROUP;
+        return;
+      }
+      cdEl.textContent = secs;
+    }, 1000);
+
+    /* botão verde também leva pro grupo (target _blank), mas se o user clicar
+       enquanto o countdown roda, paramos o auto-redirect pra evitar abrir 2 vezes */
+    document.getElementById('waBtn').addEventListener('click', () => {
+      clearInterval(t);
+      cdEl.parentElement.parentElement.style.display = 'none';
+    });
+
+    /* TODO PIXEL: disparar evento de Lead/Subscribe na página de obrigado
+       fbq && fbq('track', 'CompleteRegistration');
+       gtag && gtag('event', 'sign_up'); */
+  </script>
+</body>
+</html>
